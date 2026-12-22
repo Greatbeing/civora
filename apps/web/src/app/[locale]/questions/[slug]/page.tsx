@@ -125,12 +125,12 @@ export default async function HumanQuestionPage({
             <div className="flex flex-wrap items-center justify-between gap-4">
               <Link
                 href={localePath(locale, "/questions")}
-                className="inline-flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.12em] text-ink-3 transition hover:text-vermilion"
+                className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-3 transition hover:text-vermilion"
               >
                 <ArrowLeft size={12} strokeWidth={1.5} />
                 {isZh ? "所有问题" : "All questions"}
               </Link>
-              <span className="font-mono text-[9px] uppercase tracking-[0.12em] text-ink-3">
+              <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-3">
                 {isZh ? "人间问题" : "Human Questions"} · Q
                 {String(question.number).padStart(2, "0")}
               </span>
@@ -150,7 +150,7 @@ export default async function HumanQuestionPage({
                   {isZh ? question.standfirst_zh : question.standfirst_en}
                 </p>
               </div>
-              <dl className="grid grid-cols-2 gap-x-5 gap-y-3 border-t border-line pt-4 font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3 lg:min-w-[180px] lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
+              <dl className="grid grid-cols-2 gap-x-5 gap-y-3 border-t border-line pt-4 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3 lg:min-w-[180px] lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
                 <div>
                   <dt className="text-ink-3">{isZh ? "阅读" : "Reading"}</dt>
                   <dd className="mt-1 inline-flex items-center gap-1.5 text-ink-2">
@@ -202,14 +202,14 @@ export default async function HumanQuestionPage({
                 className="mt-14 scroll-mt-24 border-t border-line pt-10"
               >
                 <div className="flex items-baseline justify-between gap-4">
-                  <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-vermilion">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-vermilion">
                     {String(index + 1).padStart(2, "0")} ·{" "}
                     {isZh ? section.label_zh : section.label_en}
                   </p>
                   {concept ? (
                     <Link
                       href={localePath(locale, `/atlas/${concept.id}`)}
-                      className="inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3 transition hover:text-vermilion"
+                      className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3 transition hover:text-vermilion"
                     >
                       {isZh ? "概念记录" : "Concept record"}
                       <ArrowUpRight size={10} strokeWidth={1.5} />
@@ -236,7 +236,7 @@ export default async function HumanQuestionPage({
                     <p className="mt-4 font-serif text-[15px] leading-[1.8] text-ink-2">
                       {passage.translation_en}
                     </p>
-                    <footer className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3">
+                    <footer className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                       <span>{passage.locator}</span>
                       {concept ? (
                         <Link
@@ -249,7 +249,7 @@ export default async function HumanQuestionPage({
                     </footer>
                     {passage.translation_note_zh || passage.translation_note_en ? (
                       <details className="mt-4">
-                        <summary className="cursor-pointer font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3">
+                        <summary className="cursor-pointer font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                           {isZh ? "译注" : "Translation note"}
                         </summary>
                         <p className="mt-2 text-[12px] leading-[1.8] text-ink-3">
@@ -270,7 +270,7 @@ export default async function HumanQuestionPage({
                 </div>
 
                 <p className="mt-4 border-l border-line-strong pl-4 text-[12.5px] leading-[1.85] text-ink-3">
-                  <span className="font-mono text-[9px] uppercase tracking-[0.08em] text-vermilion">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-vermilion">
                     {isZh ? "它不意味着" : "It does not mean"}
                   </span>{" "}
                   {isZh ? section.not_zh : section.not_en}
@@ -279,25 +279,25 @@ export default async function HumanQuestionPage({
             ))}
 
             <section className="mt-14 border border-ink bg-ink p-6 text-paper md:p-9">
-              <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-paper/55">
+              <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-paper/80">
                 {isZh ? "一个关键区分" : "One distinction"}
               </p>
               <h2 className="mt-3 font-serif text-[clamp(1.8rem,3vw,2.6rem)] leading-none">
                 {isZh ? question.distinction.title_zh : question.distinction.title_en}
               </h2>
-              <p className="mt-4 max-w-xl text-[13.5px] leading-[1.85] text-paper/65">
+              <p className="mt-4 max-w-xl text-[13.5px] leading-[1.85] text-paper/85">
                 {isZh ? question.distinction.lead_zh : question.distinction.lead_en}
               </p>
               <div className="mt-7 grid gap-4 md:grid-cols-3">
                 {question.distinction.items.map((item, index) => (
                   <div key={item.label_en} className="border-t border-paper/20 pt-4">
-                    <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-paper/40">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-paper/75">
                       0{index + 1}
                     </p>
                     <p className="mt-2 font-serif text-[1.2rem]">
                       {isZh ? item.label_zh : item.label_en}
                     </p>
-                    <p className="mt-2 text-[12px] leading-[1.8] text-paper/60">
+                    <p className="mt-2 text-[12px] leading-[1.8] text-paper/80">
                       {isZh ? item.text_zh : item.text_en}
                     </p>
                   </div>
@@ -313,7 +313,7 @@ export default async function HumanQuestionPage({
               <p className="mt-4 text-[14.5px] leading-[1.95] text-ink-2">
                 {isZh ? question.practice.body_zh : question.practice.body_en}
               </p>
-              <p className="mt-5 border-t border-line pt-4 text-[11.5px] leading-[1.8] text-ink-3">
+              <p className="mt-5 border-t border-line pt-4 text-[12px] leading-[1.8] text-ink-3">
                 {isZh ? question.practice.note_zh : question.practice.note_en}
               </p>
             </section>
@@ -323,7 +323,7 @@ export default async function HumanQuestionPage({
             </p>
 
             <details className="mt-12 border border-line bg-surface">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-mono text-[9px] uppercase tracking-[0.1em] text-ink-2">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-mono text-[11px] uppercase tracking-[0.1em] text-ink-2">
                 <span className="inline-flex items-center gap-2">
                   <ShieldCheck size={13} className="text-celadon" strokeWidth={1.5} />
                   {isZh ? "来源、限制与未完成之处" : "Sources, limits and unfinished edges"}
@@ -349,7 +349,7 @@ export default async function HumanQuestionPage({
                           >
                             {isZh ? concept.labels.zh : concept.labels.en}
                           </Link>
-                          <span className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+                          <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                             {TRADITIONS[concept.tradition.id]?.[locale] ?? concept.tradition.id}
                           </span>
                         </div>
@@ -362,11 +362,11 @@ export default async function HumanQuestionPage({
                             return (
                               <li
                                 key={source.id}
-                                className="grid gap-1 text-[11.5px] leading-[1.7] text-ink-2 sm:grid-cols-[1fr_auto] sm:gap-4"
+                                className="grid gap-1 text-[12px] leading-[1.7] text-ink-2 sm:grid-cols-[1fr_auto] sm:gap-4"
                               >
                                 <span>
                                   {isPrimary ? (
-                                    <span className="mr-1.5 border border-vermilion/30 bg-vermilion/[0.05] px-1 py-0.5 font-mono text-[7.5px] uppercase tracking-[0.06em] text-vermilion">
+                                    <span className="mr-1.5 border border-vermilion/30 bg-vermilion/[0.05] px-1 py-0.5 font-mono text-[11px] uppercase tracking-[0.06em] text-vermilion">
                                       {isZh ? "本篇引文来源" : "Quoted here"}
                                     </span>
                                   ) : null}
@@ -376,7 +376,7 @@ export default async function HumanQuestionPage({
                                     : ""}
                                   {source.locator ? ` · ${source.locator}` : ""}
                                 </span>
-                                <span className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+                                <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                                   {SOURCE_TYPES[source.source_type]?.[locale] ?? source.source_type}
                                   {" · "}
                                   {RIGHTS_STATUS[source.rights_status]?.[locale] ??
@@ -392,7 +392,7 @@ export default async function HumanQuestionPage({
                 </div>
 
                 <div className="mt-6 border-t border-line pt-4">
-                  <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-ink-3">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                     {isZh ? "这篇读本的限制" : "Limits of this reading"}
                   </p>
                   <ul className="mt-3 space-y-2">
@@ -402,19 +402,19 @@ export default async function HumanQuestionPage({
                     ).map((limit) => (
                       <li
                         key={limit}
-                        className="grid grid-cols-[12px_1fr] gap-2 text-[11.5px] leading-[1.8] text-ink-3"
+                        className="grid grid-cols-[12px_1fr] gap-2 text-[12px] leading-[1.8] text-ink-3"
                       >
                         <span className="mt-[0.6em] h-px w-2 bg-vermilion/70" aria-hidden="true" />
                         <span>{limit}</span>
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-4 font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+                  <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                     {isZh
                       ? `编辑状态 · ${question.editorial.status} · L${question.editorial.review_level}`
                       : `Editorial status · ${question.editorial.status} · L${question.editorial.review_level}`}
                   </p>
-                  <p className="mt-4 text-[11.5px] leading-[1.8] text-ink-3">
+                  <p className="mt-4 text-[12px] leading-[1.8] text-ink-3">
                     {isZh ? "发现引文、翻译或判断上的问题？" : "Found a problem with a quotation, translation or judgement?"}{" "}
                     <a
                       href="https://github.com/Greatbeing/civora/issues/new?template=content_review.yml"
@@ -435,7 +435,7 @@ export default async function HumanQuestionPage({
                   <Link
                     key={section.id}
                     href={localePath(locale, `/atlas/${concept.id}`)}
-                    className="inline-flex items-center gap-2 border border-line bg-surface px-3 py-2 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2 transition hover:border-vermilion/40 hover:text-vermilion"
+                    className="inline-flex items-center gap-2 border border-line bg-surface px-3 py-2 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 transition hover:border-vermilion/40 hover:text-vermilion"
                   >
                     {concept.labels.original_script ?? concept.labels.zh}
                     <span className="text-ink-3">{concept.labels[locale]}</span>
@@ -454,7 +454,7 @@ export default async function HumanQuestionPage({
                 href={localePath(locale, `/questions/${previous.slug}`)}
                 className="group border-b border-line py-7 sm:border-b-0 sm:border-r sm:pr-8"
               >
-                <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-ink-3">
+                <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                   {isZh ? "上一篇" : "Previous"}
                 </p>
                 <p className="mt-2 font-serif text-[1.35rem] leading-tight text-ink transition group-hover:text-vermilion">
@@ -469,7 +469,7 @@ export default async function HumanQuestionPage({
                 href={localePath(locale, `/questions/${next.slug}`)}
                 className="group py-7 text-left sm:pl-8 sm:text-right"
               >
-                <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-ink-3">
+                <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                   {isZh ? "下一篇" : "Next"}
                 </p>
                 <p className="mt-2 font-serif text-[1.35rem] leading-tight text-ink transition group-hover:text-vermilion">
@@ -481,7 +481,7 @@ export default async function HumanQuestionPage({
                 href={localePath(locale, "/questions")}
                 className="group py-7 text-left sm:pl-8 sm:text-right"
               >
-                <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-ink-3">
+                <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                   {isZh ? "回到" : "Return to"}
                 </p>
                 <p className="mt-2 font-serif text-[1.35rem] leading-tight text-ink transition group-hover:text-vermilion">

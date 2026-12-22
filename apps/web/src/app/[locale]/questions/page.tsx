@@ -75,7 +75,7 @@ export default async function QuestionsPage({
               ].map(([value, label]) => (
                 <div key={label}>
                   <p className="font-serif text-[2rem] leading-none">{value}</p>
-                  <p className="mt-2 font-mono text-[8.5px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
+                  <p className="mt-2 font-mono text-[11px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
                     {label}
                   </p>
                 </div>
@@ -131,7 +131,7 @@ export default async function QuestionsPage({
                   })}
                 </ol>
               </div>
-              <p className="border-t border-line pt-4 font-mono text-[9px] leading-[1.7] uppercase tracking-[0.08em] text-ink-3">
+              <p className="border-t border-line pt-4 font-mono text-[11px] leading-[1.7] uppercase tracking-[0.08em] text-ink-3">
                 {isZh
                   ? "编辑性导读 · L1 来源草稿 · 不是心理、医疗或法律建议"
                   : "Editorial readings · L1 sourced drafts · not psychological, medical or legal advice"}

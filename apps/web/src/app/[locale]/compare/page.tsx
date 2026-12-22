@@ -94,7 +94,7 @@ export default async function ComparePage({
                   [isZh ? "最后读边界" : "End with the limits", isZh ? "它说明这次比较本身会在哪里误导你。" : "It says where the comparison itself will mislead you."],
                 ].map(([title, body], index) => (
                   <li key={title} className="grid grid-cols-[18px_1fr] gap-2">
-                    <span className="font-mono text-[9px] text-vermilion">0{index + 1}</span>
+                    <span className="font-mono text-[11px] text-vermilion">0{index + 1}</span>
                     <div>
                       <p className="text-[12.5px] text-ink">{title}</p>
                       <p className="mt-0.5 text-[11px] leading-relaxed text-ink-3">{body}</p>
@@ -114,7 +114,7 @@ export default async function ComparePage({
             ].map(([value, label]) => (
               <div key={String(label)}>
                 <dd className="font-serif text-[1.9rem] leading-none text-ink">{value}</dd>
-                <dt className="mt-2 font-mono text-[8px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
+                <dt className="mt-2 font-mono text-[11px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
                   {label}
                 </dt>
               </div>
@@ -166,7 +166,7 @@ export default async function ComparePage({
                   <div key={item.title} className="border border-line bg-surface p-5">
                     <Icon size={17} className="text-vermilion" strokeWidth={1.4} />
                     <p className="mt-4 font-serif text-[17px] leading-snug">{item.title}</p>
-                    <p className="mt-2 text-[11.5px] leading-[1.8] text-ink-3">{item.body}</p>
+                    <p className="mt-2 text-[12px] leading-[1.8] text-ink-3">{item.body}</p>
                   </div>
                 );
               })}

@@ -53,7 +53,7 @@ export default async function PathsPage({
             </div>
             <div className="border border-line bg-paper-deep p-5">
               <p className="eyebrow">{isZh ? "方法说明" : "Method note"}</p>
-              <p className="mt-2 text-[11.5px] leading-[1.85] text-ink-3">
+              <p className="mt-2 text-[12px] leading-[1.85] text-ink-3">
                 {isZh
                   ? "路径不是课程，也不授予资格。判断题是未经验证的试点工具，不能作为学习评估。所有路径状态为「审校中」，审校级别 L1–L2。"
                   : "Paths are not courses and confer no credential. The questions are unvalidated pilot instruments, not learning assessments. Every path is marked under review at L1–L2."}
@@ -72,17 +72,20 @@ export default async function PathsPage({
                 key={path.id}
                 className="group relative flex flex-col border border-line bg-surface p-5 transition hover:border-line-strong md:p-6"
               >
-                <span className="pointer-events-none absolute right-4 top-2 font-serif text-[4.5rem] leading-none text-ink/[0.045]">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute right-4 top-2 font-serif text-[4.5rem] leading-none text-ink/[0.045]"
+                >
                   {String(index + 1).padStart(2, "0")}
                 </span>
 
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="chip chip-active">{tradition}</span>
-                  <span className="inline-flex items-center gap-1 font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                  <span className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                     <Clock3 size={9} strokeWidth={1.6} />
                     {path.duration_minutes} {ui.minutes}
                   </span>
-                  <span className="inline-flex items-center gap-1 font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                  <span className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                     <Route size={9} strokeWidth={1.6} />
                     {path.steps.length} {ui.steps}
                   </span>
@@ -99,7 +102,7 @@ export default async function PathsPage({
 
                 <ul className="mt-5 space-y-2 border-t border-line pt-4">
                   {(isZh ? path.objectives_zh : path.objectives_en).slice(0, 3).map((objective) => (
-                    <li key={objective} className="grid grid-cols-[12px_1fr] gap-2 text-[11.5px] leading-relaxed text-ink-2">
+                    <li key={objective} className="grid grid-cols-[12px_1fr] gap-2 text-[12px] leading-relaxed text-ink-2">
                       <span className="mt-2 h-px w-2 bg-vermilion" />
                       {objective}
                     </li>
@@ -107,12 +110,12 @@ export default async function PathsPage({
                 </ul>
 
                 <div className="mt-auto flex items-center justify-between gap-3 border-t border-line pt-4">
-                  <span className="font-mono text-[8px] uppercase tracking-[0.06em] text-ink-3">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                     {ui.underReview} · L{path.editorial.review_level}
                   </span>
                   <Link
                     href={localePath(locale, `/paths/${path.id}`)}
-                    className="inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2 transition group-hover:text-vermilion"
+                    className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 transition group-hover:text-vermilion"
                   >
                     {ui.startPath}
                     <ArrowUpRight size={11} strokeWidth={1.6} />
@@ -131,7 +134,7 @@ export default async function PathsPage({
           </p>
           <Link
             href={localePath(locale, "/bridge")}
-            className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2 hover:text-vermilion"
+            className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 hover:text-vermilion"
           >
             {isZh ? "换一种方式开始" : "Start another way"}
             <ArrowUpRight size={11} strokeWidth={1.6} />

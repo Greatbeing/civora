@@ -58,10 +58,10 @@ function QuestionCard({
   return (
     <div className="border border-line bg-surface">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-5 py-2.5">
-        <span className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-vermilion">
+        <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-vermilion">
           {label}
         </span>
-        <span className="font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+        <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
           {hint}
         </span>
       </div>
@@ -87,7 +87,7 @@ function QuestionCard({
                 }`}
               >
                 <span
-                  className={`mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center border font-mono text-[8px] uppercase ${
+                  className={`mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center border font-mono text-[11px] uppercase ${
                     showAnswer
                       ? "border-celadon text-celadon"
                       : isChosen
@@ -106,7 +106,7 @@ function QuestionCard({
         {answered ? (
           <div className="mt-4 border-t border-line pt-3">
             <p
-              className={`flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.06em] ${
+              className={`flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.06em] ${
                 correct ? "text-celadon" : "text-vermilion"
               }`}
             >
@@ -123,7 +123,7 @@ function QuestionCard({
             <button
               type="button"
               onClick={() => onChoose("")}
-              className="mt-3 inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-ink"
+              className="mt-3 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-ink"
             >
               <RotateCcw size={10} strokeWidth={1.6} />
               {retryLabel}
@@ -222,7 +222,7 @@ export function PathRunner({
             </p>
           </div>
           <div className="text-right">
-            <p className="font-mono text-[9px] uppercase tracking-[0.06em] text-ink-3">
+            <p className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
               {doneCount} / {steps.length} {isZh ? "完成" : "done"}
             </p>
             <div className="mt-1.5 h-[2px] w-28 bg-line">
@@ -241,7 +241,7 @@ export function PathRunner({
               <li key={step.id} className="relative grid gap-4 border-b border-line py-5 md:grid-cols-[auto_1fr_auto] md:items-start md:gap-6">
                 <div className="flex items-center gap-3 md:block">
                   <span
-                    className={`inline-flex h-8 w-8 items-center justify-center border font-mono text-[10px] transition ${
+                    className={`inline-flex h-8 w-8 items-center justify-center border font-mono text-[11px] transition ${
                       done
                         ? "border-celadon bg-celadon text-paper"
                         : "border-line-strong bg-surface text-ink-2"
@@ -259,7 +259,7 @@ export function PathRunner({
                     >
                       {step.title}
                     </Link>
-                    <span className="border border-line px-1.5 py-0.5 font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                    <span className="border border-line px-1.5 py-0.5 font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                       {step.conceptLabel}
                     </span>
                   </div>
@@ -268,7 +268,7 @@ export function PathRunner({
                   </p>
                   <Link
                     href={step.href}
-                    className="mt-2 inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
+                    className="mt-2 inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
                   >
                     {ui.readRecord}
                     <ArrowUpRight size={10} strokeWidth={1.6} />
@@ -279,7 +279,7 @@ export function PathRunner({
                   type="button"
                   onClick={() => toggleStep(step.id)}
                   aria-pressed={done}
-                  className={`justify-self-start border px-2.5 py-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] transition md:justify-self-end ${
+                  className={`justify-self-start border px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.06em] transition md:justify-self-end ${
                     done
                       ? "border-celadon/40 text-celadon"
                       : "border-line text-ink-3 hover:border-line-strong hover:text-ink"
@@ -296,7 +296,7 @@ export function PathRunner({
           <button
             type="button"
             onClick={reset}
-            className="inline-flex items-center gap-1.5 font-mono text-[8px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
+            className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
           >
             <RotateCcw size={9} strokeWidth={1.6} />
             {ui.resetProgress}
@@ -316,7 +316,7 @@ export function PathRunner({
 
       {complete ? (
         <div className="border border-celadon/35 bg-celadon/[0.06] p-5 md:p-6">
-          <p className="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.08em] text-celadon">
+          <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-celadon">
             <CheckCircle2 size={13} strokeWidth={1.8} />
             {isZh ? "路径已完成" : "Path complete"}
           </p>
@@ -336,7 +336,7 @@ export function PathRunner({
             {nextPath ? (
               <Link
                 href={nextPath.href}
-                className="inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
+                className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
               >
                 {isZh ? "下一条路径" : "Next path"} · {nextPath.title}
                 <ArrowUpRight size={11} strokeWidth={1.5} />

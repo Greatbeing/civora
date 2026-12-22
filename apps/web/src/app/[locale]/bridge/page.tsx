@@ -79,7 +79,7 @@ export default async function BridgePage({
               ].map(([label, className]) => (
                 <span
                   key={label}
-                  className={`inline-flex items-center gap-1.5 border border-line px-2.5 py-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] ${className}`}
+                  className={`inline-flex items-center gap-1.5 border border-line px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.06em] ${className}`}
                 >
                   <span className="h-1 w-1 rounded-full bg-current opacity-60" />
                   {label}
@@ -151,7 +151,7 @@ export default async function BridgePage({
             </p>
             <Link
               href={localePath(locale, "/developers")}
-              className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
+              className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
             >
               {isZh ? "查看完整评测" : "View the full evaluation"}
               <ArrowUpRight size={11} strokeWidth={1.5} />

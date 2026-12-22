@@ -89,7 +89,7 @@ export default async function DevelopersPage({
               ].map(([value, label]) => (
                 <div key={String(label)}>
                   <dd className="font-serif text-[1.9rem] leading-none text-ink">{value}</dd>
-                  <dt className="mt-2 font-mono text-[8px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
+                  <dt className="mt-2 font-mono text-[11px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
                     {label}
                   </dt>
                 </div>
@@ -148,12 +148,12 @@ export default async function DevelopersPage({
                 return (
                   <li key={item.title} className="relative grid grid-cols-[auto_1fr] gap-4 border-l border-line pb-5 pl-5 last:pb-0">
                     <span className="absolute -left-[5px] top-1 h-2.5 w-2.5 rounded-full border border-line-strong bg-paper" />
-                    <span className="mt-0.5 font-mono text-[8px] text-ink-3">
+                    <span className="mt-0.5 font-mono text-[11px] text-ink-3">
                       {String(index + 1).padStart(2, "0")}
                     </span>
                     <div>
-                      <p className="font-mono text-[10px] tracking-[0.02em] text-ink">{item.title}</p>
-                      <p className="mt-1 text-[11.5px] leading-[1.8] text-ink-3">{item.body}</p>
+                      <p className="font-mono text-[11px] tracking-[0.02em] text-ink">{item.title}</p>
+                      <p className="mt-1 text-[12px] leading-[1.8] text-ink-3">{item.body}</p>
                     </div>
                   </li>
                 );
@@ -164,13 +164,13 @@ export default async function DevelopersPage({
           <div className="space-y-4">
             <div className="border border-line bg-surface">
               <div className="flex items-center justify-between border-b border-line px-4 py-2.5">
-                <span className="inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2">
+                <span className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2">
                   <Terminal size={11} strokeWidth={1.6} />
                   {isZh ? "接口调用" : "Request"}
                 </span>
-                <span className="font-mono text-[8px] text-ink-3">application/json</span>
+                <span className="font-mono text-[11px] text-ink-3">application/json</span>
               </div>
-              <pre className="overflow-x-auto px-4 py-4 font-mono text-[10.5px] leading-[1.8] text-ink-2">
+              <pre className="overflow-x-auto px-4 py-4 font-mono text-[11px] leading-[1.8] text-ink-2">
 {`curl -s /api/guide \\
   -H 'content-type: application/json' \\
   -d '{
@@ -183,13 +183,13 @@ export default async function DevelopersPage({
 
             <div className="border border-line bg-surface">
               <div className="flex items-center justify-between border-b border-line px-4 py-2.5">
-                <span className="inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2">
+                <span className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2">
                   <FileJson2 size={11} strokeWidth={1.6} />
                   {isZh ? "响应结构（节选）" : "Response shape (abridged)"}
                 </span>
-                <span className="font-mono text-[8px] text-ink-3">GuideAnswer</span>
+                <span className="font-mono text-[11px] text-ink-3">GuideAnswer</span>
               </div>
-              <pre className="overflow-x-auto px-4 py-4 font-mono text-[10.5px] leading-[1.8] text-ink-2">
+              <pre className="overflow-x-auto px-4 py-4 font-mono text-[11px] leading-[1.8] text-ink-2">
 {`{
   "status": "answer",
   "question": "…",
@@ -230,14 +230,14 @@ export default async function DevelopersPage({
               <p className="eyebrow">{isZh ? "内部接地检查" : "Internal grounding checks"}</p>
               <h2 className="mt-2 font-serif text-2xl leading-snug">
                 {report.passed} / {report.total} {isZh ? "通过" : "passing"}
-                <span className="ml-3 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-3">
+                <span className="ml-3 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                   {abstentions} {isZh ? "例预期拒答" : "expected abstentions"}
                 </span>
               </h2>
             </div>
             <Link
               href={localePath(locale, "/bridge")}
-              className="inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2 hover:text-vermilion"
+              className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 hover:text-vermilion"
             >
               {ui.ask}
               <ArrowUpRight size={11} strokeWidth={1.6} />
@@ -252,15 +252,15 @@ export default async function DevelopersPage({
                   key={result.case.id}
                   className="grid gap-2 border-b border-line px-4 py-3 last:border-0 sm:grid-cols-[64px_1fr_130px_auto] sm:items-center"
                 >
-                  <span className="font-mono text-[8.5px] uppercase tracking-[0.05em] text-ink-3">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                     {result.case.id}
                   </span>
                   <p className="text-[12px] leading-relaxed text-ink-2">{result.case.question}</p>
-                  <span className="font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                     {kind?.[locale] ?? result.case.kind}
                   </span>
                   <span
-                    className={`inline-flex items-center gap-1 font-mono text-[8px] uppercase tracking-[0.05em] ${
+                    className={`inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.05em] ${
                       result.passed ? "text-celadon" : "text-vermilion"
                     }`}
                   >
@@ -274,10 +274,10 @@ export default async function DevelopersPage({
 
           <details className="mt-3 border border-line bg-surface">
             <summary className="flex cursor-pointer list-none items-center justify-between px-4 py-3">
-              <span className="font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2">
+              <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2">
                 {isZh ? `其余 ${rest.length} 条用例` : `The remaining ${rest.length} cases`}
               </span>
-              <span className="font-mono text-[8px] text-ink-3">
+              <span className="font-mono text-[11px] text-ink-3">
                 {isZh ? "含 7 例拒答情境" : "including 7 abstention scenarios"}
               </span>
             </summary>
@@ -289,15 +289,15 @@ export default async function DevelopersPage({
                     key={result.case.id}
                     className="grid gap-2 border-b border-line px-4 py-3 last:border-0 sm:grid-cols-[64px_1fr_130px_auto] sm:items-center"
                   >
-                    <span className="font-mono text-[8.5px] uppercase tracking-[0.05em] text-ink-3">
+                    <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                       {result.case.id}
                     </span>
                     <p className="text-[12px] leading-relaxed text-ink-2">{result.case.question}</p>
-                    <span className="font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                    <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                       {kind?.[locale] ?? result.case.kind}
                     </span>
                     <span
-                      className={`inline-flex items-center gap-1 font-mono text-[8px] uppercase tracking-[0.05em] ${
+                      className={`inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.05em] ${
                         result.passed ? "text-celadon" : "text-vermilion"
                       }`}
                     >

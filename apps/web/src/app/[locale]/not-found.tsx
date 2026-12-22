@@ -51,7 +51,7 @@ export default function LocaleNotFound() {
         </div>
       </div>
 
-      <p className="mt-8 font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+      <p className="mt-8 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
         Research preview · 12 records · L1 editorial review
       </p>
     </section>

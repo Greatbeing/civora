@@ -75,7 +75,7 @@ export default async function DialoguePage({
               ].map(([value, label]) => (
                 <div key={label}>
                   <p className="font-serif text-[2rem] leading-none">{value}</p>
-                  <p className="mt-2 font-mono text-[8.5px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
+                  <p className="mt-2 font-mono text-[11px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
                     {label}
                   </p>
                 </div>

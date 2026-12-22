@@ -123,12 +123,12 @@ export default async function ComparisonPage({
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <Link
               href={localePath(locale, "/compare")}
-              className="inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
+              className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
             >
               <ArrowLeft size={10} strokeWidth={1.6} />
               {isZh ? "对照室" : "Comparison Room"}
             </Link>
-            <span className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+            <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
               CMP—{String(entry.ordinal).padStart(2, "0")}
             </span>
           </div>
@@ -138,7 +138,7 @@ export default async function ComparisonPage({
               <div className="flex flex-wrap items-center gap-2">
                 <TraditionChip tradition={owner.tradition.id} locale={locale} />
                 <ComparisonStatusChip status={comparison.status} locale={locale} />
-                <span className="border border-line px-2 py-0.5 font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                <span className="border border-line px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                   L{owner.editorial.review_level}
                 </span>
               </div>
@@ -170,7 +170,7 @@ export default async function ComparisonPage({
                   >
                     {value}
                   </p>
-                  <p className="mt-2 font-mono text-[8px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
+                  <p className="mt-2 font-mono text-[11px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
                     {label}
                   </p>
                 </div>
@@ -196,7 +196,7 @@ export default async function ComparisonPage({
                 <h2 className="relative mt-3 font-serif text-[2rem] leading-none">
                   {ownerLabel}
                 </h2>
-                <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.1em] text-ink-3">
+                <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                   {owner.labels.transliteration ? `${owner.labels.transliteration} · ` : ""}
                   {owner.labels.en}
                 </p>
@@ -205,7 +205,7 @@ export default async function ComparisonPage({
                 </p>
                 <Link
                   href={localePath(locale, `/atlas/${owner.id}`)}
-                  className="mt-5 inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
+                  className="mt-5 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
                 >
                   {ui.readRecord}
                   <ArrowUpRight size={10} strokeWidth={1.6} />
@@ -223,7 +223,7 @@ export default async function ComparisonPage({
                 <h2 className="relative mt-3 font-serif text-[1.55rem] leading-[1.25]">
                   {compared}
                 </h2>
-                <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.1em] text-ink-3">
+                <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                   {target ? (isZh ? "本图鉴另有记录" : "Also in the atlas") : isZh ? "外部概念" : "External concept"}
                 </p>
                 {target ? (
@@ -233,7 +233,7 @@ export default async function ComparisonPage({
                     </p>
                     <Link
                       href={localePath(locale, `/atlas/${target.id}`)}
-                      className="mt-5 inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
+                      className="mt-5 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
                     >
                       {ui.readRecord}
                       <ArrowUpRight size={10} strokeWidth={1.6} />
@@ -285,11 +285,11 @@ export default async function ComparisonPage({
             <section className="mt-10">
               <div className="border border-vermilion/35 bg-vermilion/[0.035]">
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-vermilion/25 px-5 py-3">
-                  <p className="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.08em] text-vermilion">
+                  <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-vermilion">
                     <ShieldAlert size={12} strokeWidth={1.7} />
                     03 — {ui.burden}
                   </p>
-                  <p className="font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                     {isZh ? "不得省略" : "Do not omit"}
                   </p>
                 </div>
@@ -305,7 +305,7 @@ export default async function ComparisonPage({
                   ))}
                 </ul>
               </div>
-              <p className="mt-3 max-w-2xl text-[11.5px] leading-[1.85] text-ink-3">
+              <p className="mt-3 max-w-2xl text-[12px] leading-[1.85] text-ink-3">
                 {isZh
                   ? "类比的边界不是免责声明，而是比较结果的一部分。只读相似之处，你得到的是一个听起来成立、但无法承担的结论。"
                   : "Limits are not a disclaimer; they are part of the result. Read the similarities alone and you get a conclusion that sounds true but cannot carry its weight."}
@@ -321,7 +321,7 @@ export default async function ComparisonPage({
                     key={source.id}
                     className="grid gap-2 border-b border-line bg-surface px-4 py-4 last:border-0 md:grid-cols-[28px_1fr_auto] md:items-start md:gap-4"
                   >
-                    <span className="font-mono text-[9px] text-ink-3">
+                    <span className="font-mono text-[11px] text-ink-3">
                       {String(sourceIndex + 1).padStart(2, "0")}
                     </span>
                     <div>
@@ -332,11 +332,11 @@ export default async function ComparisonPage({
                           .join(" · ")}
                       </p>
                       <div className="mt-1.5 flex flex-wrap items-center gap-2">
-                        <span className="font-mono text-[8.5px] text-ink-3">
+                        <span className="font-mono text-[11px] text-ink-3">
                           <SourceTypeLabel type={source.source_type} locale={locale} />
                         </span>
                         {source.locator ? (
-                          <span className="font-mono text-[8.5px] text-ink-3">{source.locator}</span>
+                          <span className="font-mono text-[11px] text-ink-3">{source.locator}</span>
                         ) : null}
                         <RightsBadge rights={source.rights_status} locale={locale} />
                       </div>
@@ -346,13 +346,13 @@ export default async function ComparisonPage({
                         href={source.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-1 font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3 hover:text-vermilion"
+                        className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3 hover:text-vermilion"
                       >
                         {ui.openSource}
                         <ExternalLink size={9} strokeWidth={1.6} />
                       </a>
                     ) : (
-                      <span className="font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                         {isZh ? "纸本" : "Print"}
                       </span>
                     )}
@@ -363,10 +363,10 @@ export default async function ComparisonPage({
 
             {/* ----------------------------------------------------------- method */}
             <section className="mt-8 border-l-2 border-line pl-4">
-              <p className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+              <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                 {isZh ? "这份档案如何形成" : "How this dossier was made"}
               </p>
-              <p className="mt-2 max-w-2xl text-[11.5px] leading-[1.85] text-ink-3">
+              <p className="mt-2 max-w-2xl text-[12px] leading-[1.85] text-ink-3">
                 {isZh
                   ? `档案直接取自「${owner.labels.zh}」概念记录中的对照字段，不另行改写。内容模型要求每份比较至少列出一条类比的边界；任何对英文原文的修改都必须在同一次提交中更新中文字段。`
                   : `The dossier is read directly from the comparison fields in the ${owner.labels.en} concept record; it is not rewritten. The content model requires at least one limit of analogy per comparison, and any English edit must update the Chinese field in the same change.`}
@@ -380,11 +380,11 @@ export default async function ComparisonPage({
               <div className="border border-line bg-surface p-4">
                 <div className="flex items-center justify-between gap-2">
                   <p className="eyebrow">{isZh ? "档案状态" : "Dossier status"}</p>
-                  <span className="font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                     CMP—{String(entry.ordinal).padStart(2, "0")}
                   </span>
                 </div>
-                <dl className="mt-3 space-y-2 text-[11.5px]">
+                <dl className="mt-3 space-y-2 text-[12px]">
                   <div className="flex justify-between gap-3">
                     <dt className="text-ink-3">{ui.status}</dt>
                     <dd>
@@ -410,7 +410,7 @@ export default async function ComparisonPage({
                 </dl>
                 <Link
                   href={localePath(locale, `/atlas/${owner.id}`)}
-                  className="mt-4 inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2 underline-offset-4 hover:text-vermilion hover:underline"
+                  className="mt-4 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 underline-offset-4 hover:text-vermilion hover:underline"
                 >
                   {ui.readRecord}
                   <ArrowUpRight size={10} strokeWidth={1.6} />
@@ -436,10 +436,10 @@ export default async function ComparisonPage({
                       <li key={item.id}>
                         <Link
                           href={localePath(locale, `/compare/${item.id}`)}
-                          className="group block text-[11.5px] leading-snug text-ink-2 transition hover:text-vermilion"
+                          className="group block text-[12px] leading-snug text-ink-2 transition hover:text-vermilion"
                         >
                           {item.owner.labels[locale]} ↔ {comparedLabel(item, locale)}
-                          <span className="mt-0.5 block font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                          <span className="mt-0.5 block font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                             CMP—{String(item.ordinal).padStart(2, "0")}
                           </span>
                         </Link>
@@ -477,7 +477,7 @@ export default async function ComparisonPage({
                   />
                 ) : null}
                 <div className={direction === "next" ? "flex-1" : ""}>
-                  <p className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                     {direction === "previous" ? ui.previous : ui.next}
                   </p>
                   <p className="mt-1 font-serif text-xl">
@@ -514,10 +514,10 @@ function SectionHead({
   return (
     <div className="flex items-baseline justify-between gap-4">
       <h2 className="flex items-baseline gap-3 font-serif text-[1.6rem] leading-none text-ink">
-        <span className="font-mono text-[10px] text-vermilion">{index}</span>
+        <span className="font-mono text-[11px] text-vermilion">{index}</span>
         {title}
       </h2>
-      <span className="font-mono text-[8px] uppercase tracking-[0.1em] text-ink-3">{english}</span>
+      <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">{english}</span>
     </div>
   );
 }

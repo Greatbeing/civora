@@ -35,7 +35,7 @@ export default function GlobalNotFound() {
             <BrandMark size={40} />
             <div>
               <p className="font-serif text-[15px] leading-none">东西会客厅</p>
-              <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.12em] text-ink-3">
+              <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-3">
                 East-West Commons
               </p>
             </div>
@@ -68,7 +68,7 @@ export default function GlobalNotFound() {
             </Link>
           </div>
 
-          <p className="mt-12 font-mono text-[8px] uppercase tracking-[0.1em] text-ink-3">
+          <p className="mt-12 font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
             Research preview · 12 records · L1 editorial review · 2026
           </p>
         </main>

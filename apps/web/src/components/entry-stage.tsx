@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDown, ArrowRight, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 
@@ -26,8 +26,6 @@ type EntryCopy = {
   atlas: string;
   bridge: string;
   scroll: string;
-  figure: string;
-  caption: string;
   corpusLabel: string;
 };
 
@@ -35,6 +33,7 @@ type EntryStageProps = {
   locale: Locale;
   stats: Stat[];
   preview: EntryPreview;
+  previewHref: string;
   copy: EntryCopy;
   corpora: string[];
   corpusMeta: string;
@@ -216,6 +215,7 @@ export function EntryStage({
   locale,
   stats,
   preview,
+  previewHref,
   copy,
   corpora,
   corpusMeta,
@@ -281,14 +281,8 @@ export function EntryStage({
       </svg>
 
       <div className="entry-grid wrap">
-        <figure className="entry-portal" aria-hidden="true">
-          <div className="entry-portal__head">
-            <span>{copy.figure}</span>
-            <span className="entry-portal__head-rule" aria-hidden="true" />
-            <span>{isZh ? "回廊 / THE CLOISTER WALK" : "THE CLOISTER WALK"}</span>
-          </div>
-
-          <div className="entry-portal__frame">
+        <figure className="entry-portal">
+          <div className="entry-portal__frame" aria-hidden="true">
             <div className="entry-portal__inner">
               <div
                 className="entry-portal__ink"
@@ -299,30 +293,25 @@ export function EntryStage({
               />
               <CloisterCorridor />
             </div>
-
-            <div className="entry-portal__shade" aria-hidden="true" />
-
-            <div className="entry-plate">
-              <p className="entry-plate__index">C—01</p>
-              <p className="entry-plate__glyph">{preview.glyph}</p>
-              <p className="entry-plate__name">
-                {preview.zh}
-                <span>{preview.en}</span>
-              </p>
-              <p className="entry-plate__meta">
-                {preview.transliteration} · {preview.sources}{" "}
-                {isZh ? "条来源" : "sources"} · {preview.level}
-              </p>
-            </div>
-
-            <p className="entry-portal__caption" aria-hidden="true">
-              {isZh ? "纸、墨、朱砂 · 2026" : "paper, ink, vermilion · 2026"}
-            </p>
           </div>
 
-          <figcaption className="entry-portal__foot">
-            <span>{copy.caption}</span>
-            <span>96 × 96</span>
+          <figcaption className="entry-caption">
+            <Link href={previewHref} className="entry-caption__record">
+              <span className="entry-caption__glyph" aria-hidden="true">
+                {preview.glyph}
+              </span>
+              <span className="entry-caption__name">{preview.en}</span>
+              <ArrowUpRight
+                size={14}
+                strokeWidth={1.5}
+                aria-hidden="true"
+                className="entry-caption__arrow"
+              />
+            </Link>
+            <span className="entry-caption__meta">
+              {preview.transliteration} · {preview.sources}{" "}
+              {isZh ? "条来源" : "sources"} · {preview.level}
+            </span>
           </figcaption>
         </figure>
 

@@ -129,7 +129,7 @@ export function SearchPalette({
             className="flex h-7 w-7 shrink-0 items-center justify-center border border-line text-ink-3 transition hover:border-line-strong hover:text-ink"
           >
             <X size={13} strokeWidth={1.6} className="sm:hidden" />
-            <span className="hidden font-mono text-[10px] sm:inline">ESC</span>
+            <span className="hidden font-mono text-[11px] sm:inline">ESC</span>
           </button>
         </div>
 
@@ -164,7 +164,7 @@ export function SearchPalette({
                         {item.subtitle}
                       </span>
                     </span>
-                    <span className="shrink-0 font-mono text-[9px] uppercase tracking-[0.1em] text-ink-3">
+                    <span className="shrink-0 font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                       {kindLabel(item.kind)}
                     </span>
                     <ArrowUpRight
@@ -180,13 +180,13 @@ export function SearchPalette({
         </div>
 
         <div className="flex items-center justify-between border-t border-line px-4 py-2">
-          <span className="hidden font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3 sm:inline">
+          <span className="hidden font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3 sm:inline">
             ↑ ↓ · ENTER · ESC
           </span>
-          <span className="font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3 sm:hidden">
+          <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3 sm:hidden">
             {isZh ? "点按结果打开" : "Tap a result"}
           </span>
-          <span className="hidden font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3 sm:inline">
+          <span className="hidden font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3 sm:inline">
             {ui.searchHint}
           </span>
         </div>

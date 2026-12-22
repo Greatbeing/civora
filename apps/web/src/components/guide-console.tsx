@@ -46,7 +46,7 @@ function CitationChip({
             key={key}
             href={`#citation-${answer.trace.workflow.replace(/[^a-zA-Z0-9]+/g, "-")}-${key}`}
             title={citation?.title}
-            className="font-mono text-[9px] text-vermilion underline decoration-vermilion/30 underline-offset-2 hover:decoration-vermilion"
+            className="font-mono text-[11px] text-vermilion underline decoration-vermilion/30 underline-offset-2 hover:decoration-vermilion"
           >
             {key}
           </a>
@@ -88,7 +88,7 @@ function AnswerCard({
     >
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-5 py-2.5">
         <span
-          className={`inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.08em] ${
+          className={`inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.08em] ${
             abstained ? "text-vermilion" : "text-celadon"
           }`}
         >
@@ -99,7 +99,7 @@ function AnswerCard({
           )}
           {abstained ? ui.abstained : ui.grounded}
         </span>
-        <span className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+        <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
           {answer.trace.workflow} · {answer.trace.duration_ms}ms
         </span>
       </div>
@@ -115,7 +115,7 @@ function AnswerCard({
               <Link
                 key={concept.id}
                 href={localePath(locale, `/atlas/${concept.id}`)}
-                className="inline-flex items-center gap-1.5 border border-line bg-paper px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2 transition hover:border-line-strong hover:text-vermilion"
+                className="inline-flex items-center gap-1.5 border border-line bg-paper px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 transition hover:border-line-strong hover:text-vermilion"
               >
                 <span className="font-serif text-[11px]">{concept.glyph}</span>
                 {isZh ? concept.zh : concept.en}
@@ -129,10 +129,10 @@ function AnswerCard({
           {answer.sections.map((section, sectionIndex) => (
             <section key={section.id}>
               <div className="flex items-center gap-3">
-                <span className="font-mono text-[8.5px] tracking-[0.08em] text-vermilion">
+                <span className="font-mono text-[11px] tracking-[0.08em] text-vermilion">
                   {String(sectionIndex + 1).padStart(2, "0")}
                 </span>
-                <h4 className="font-mono text-[9.5px] uppercase tracking-[0.1em] text-ink-2">
+                <h4 className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-2">
                   {section.heading}
                 </h4>
                 <span className="h-px flex-1 bg-line" />
@@ -155,7 +155,7 @@ function AnswerCard({
                     return (
                       <p
                         key={blockIndex}
-                        className="border-l border-line pl-3 text-[11.5px] leading-[1.8] text-ink-3"
+                        className="border-l border-line pl-3 text-[12px] leading-[1.8] text-ink-3"
                       >
                         {block.text}
                       </p>
@@ -172,12 +172,12 @@ function AnswerCard({
                           <CitationChip keys={block.citations} answer={answer} />
                         </p>
                         {block.translation ? (
-                          <p className="mt-2 text-[11.5px] leading-[1.8] text-ink-3">
+                          <p className="mt-2 text-[12px] leading-[1.8] text-ink-3">
                             {block.translation}
                           </p>
                         ) : null}
                         {block.attribution ? (
-                          <p className="mt-2 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+                          <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                             {block.attribution}
                           </p>
                         ) : null}
@@ -192,7 +192,7 @@ function AnswerCard({
                     return (
                       <div key={blockIndex} className="space-y-1.5">
                         {heading ? (
-                          <p className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+                          <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                             {heading}
                           </p>
                         ) : null}
@@ -224,7 +224,7 @@ function AnswerCard({
 
         {answer.citations.length > 0 ? (
           <div className="mt-7 border-t border-line pt-4">
-            <p className="font-mono text-[8.5px] uppercase tracking-[0.1em] text-ink-3">
+            <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
               {ui.citations} · {answer.citations.length}
             </p>
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
@@ -235,15 +235,15 @@ function AnswerCard({
                   className="scroll-mt-28 border border-line bg-paper px-3 py-2.5"
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <span className="font-mono text-[9px] text-vermilion">
+                    <span className="font-mono text-[11px] text-vermilion">
                       {citation.key}
                     </span>
                     <RightsBadge rights={citation.rights_status} locale={locale} />
                   </div>
-                  <p className="mt-1.5 line-clamp-2 text-[11.5px] font-medium leading-snug text-ink">
+                  <p className="mt-1.5 line-clamp-2 text-[12px] font-medium leading-snug text-ink">
                     {citation.title}
                   </p>
-                  <p className="mt-1 font-mono text-[8.5px] text-ink-3">
+                  <p className="mt-1 font-mono text-[11px] text-ink-3">
                     {citation.concept_label}
                     {citation.locator ? ` · ${citation.locator}` : ""}
                   </p>
@@ -252,7 +252,7 @@ function AnswerCard({
                       href={citation.url}
                       target="_blank"
                       rel="noreferrer"
-                      className="mt-1 inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
+                      className="mt-1 inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
                     >
                       {ui.openSource}
                       <ArrowUpRight size={9} strokeWidth={1.5} />
@@ -266,7 +266,7 @@ function AnswerCard({
 
         {answer.follow_ups.length > 0 ? (
           <div className="mt-5">
-            <p className="font-mono text-[8.5px] uppercase tracking-[0.1em] text-ink-3">
+            <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
               {ui.tryThis}
             </p>
             <div className="mt-2 flex flex-wrap gap-2">
@@ -283,7 +283,7 @@ function AnswerCard({
                       input.focus();
                     }
                   }}
-                  className="border border-line bg-paper px-2.5 py-1.5 text-left text-[11.5px] text-ink-2 transition hover:border-line-strong hover:text-ink"
+                  className="border border-line bg-paper px-2.5 py-1.5 text-left text-[12px] text-ink-2 transition hover:border-line-strong hover:text-ink"
                 >
                   {question}
                 </button>
@@ -294,7 +294,7 @@ function AnswerCard({
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3">
           <div className="flex items-center gap-2">
-            <span className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+            <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
               {ui.feedback}
             </span>
             {(
@@ -319,13 +319,13 @@ function AnswerCard({
               </button>
             ))}
             {feedback[message.id] ? (
-              <span className="font-mono text-[8px] uppercase tracking-[0.04em] text-celadon">
+              <span className="font-mono text-[11px] uppercase tracking-[0.04em] text-celadon">
                 {ui.thanks}
               </span>
             ) : (
               <Link
                 href={localePath(locale, "/dialogue")}
-                className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 underline-offset-2 hover:text-vermilion hover:underline"
+                className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 underline-offset-2 hover:text-vermilion hover:underline"
               >
                 {ui.reportIssue}
               </Link>
@@ -335,7 +335,7 @@ function AnswerCard({
           <button
             type="button"
             onClick={() => setTraceOpen((value) => !value)}
-            className="inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-ink"
+            className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-ink"
             aria-expanded={traceOpen}
           >
             {ui.showTrace}
@@ -351,7 +351,7 @@ function AnswerCard({
             <div className="grid gap-2">
               {answer.trace.retrieved.map((item) => (
                 <div key={item.id} className="flex items-center gap-2">
-                  <span className="w-24 shrink-0 truncate font-mono text-[8.5px] text-ink-3">
+                  <span className="w-24 shrink-0 truncate font-mono text-[11px] text-ink-3">
                     {item.label}
                   </span>
                   <span className="h-1 flex-1 bg-line">
@@ -360,13 +360,13 @@ function AnswerCard({
                       style={{ width: `${(item.score / maxScore) * 100}%` }}
                     />
                   </span>
-                  <span className="w-9 shrink-0 text-right font-mono text-[8px] text-ink-3">
+                  <span className="w-9 shrink-0 text-right font-mono text-[11px] text-ink-3">
                     {item.score}
                   </span>
                 </div>
               ))}
             </div>
-            <p className="mt-2 border-t border-line pt-2 font-mono text-[8px] leading-relaxed text-ink-3">
+            <p className="mt-2 border-t border-line pt-2 font-mono text-[11px] leading-relaxed text-ink-3">
               {answer.trace.method}
               <br />
               model: {answer.trace.model} · corpus: {answer.trace.corpus_version}
@@ -487,7 +487,7 @@ export function GuideConsole({
             </span>
             <div>
               <p className="font-serif text-[15px] leading-none">{ui.guide}</p>
-              <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.1em] text-ink-3">
+              <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                 {STATIC_EXPORT
                   ? isZh
                     ? "浏览器内组合 · 无外部模型"
@@ -508,7 +508,7 @@ export function GuideConsole({
                 type="button"
                 onClick={() => setLevel(value)}
                 aria-pressed={level === value}
-                className={`px-3 py-1.5 font-mono text-[9px] uppercase tracking-[0.06em] transition ${
+                className={`px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.06em] transition ${
                   level === value
                     ? "bg-ink text-paper"
                     : "text-ink-3 hover:text-ink"
@@ -539,7 +539,7 @@ export function GuideConsole({
               <p className="mt-3 max-w-md text-[13px] leading-[1.9] text-ink-3">
                 {ui.emptyChatHint}
               </p>
-              <p className="mt-8 font-mono text-[8.5px] uppercase tracking-[0.1em] text-ink-3">
+              <p className="mt-8 font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                 {ui.tryThis}
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -564,7 +564,7 @@ export function GuideConsole({
               {messages.map((message, index) =>
                 message.role === "user" ? (
                   <div key={message.id} className="flex flex-col items-end">
-                    <p className="font-mono text-[8px] uppercase tracking-[0.1em] text-ink-3">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-3">
                       {ui.asked}
                     </p>
                     <p className="mt-2 max-w-[85%] border-r-2 border-vermilion/50 pr-3 text-right font-serif text-[16px] leading-relaxed text-ink">
@@ -580,7 +580,7 @@ export function GuideConsole({
                     <button
                       type="button"
                       onClick={() => void ask(message.question ?? "")}
-                      className="ml-2 font-mono text-[9px] uppercase tracking-[0.06em] text-vermilion underline"
+                      className="ml-2 font-mono text-[11px] uppercase tracking-[0.06em] text-vermilion underline"
                     >
                       {ui.retry}
                     </button>
@@ -607,7 +607,7 @@ export function GuideConsole({
 
               {loading ? (
                 <div className="border border-line bg-surface p-5">
-                  <p className="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3">
+                  <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                     <Loader2 size={11} className="animate-spin" />
                     {ui.loading}
                   </p>
@@ -663,10 +663,10 @@ export function GuideConsole({
             </button>
           </div>
           <div className="mt-2 flex flex-wrap items-center justify-between gap-2 px-1">
-            <p className="font-mono text-[8px] uppercase tracking-[0.06em] text-ink-3">
+            <p className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
               Enter ↵ · Shift + Enter · {ui.intro}/{ui.deepen}
             </p>
-            <p className="font-mono text-[8px] uppercase tracking-[0.06em] text-ink-3">
+            <p className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
               {ui.citations} → {ui.sourceLedger}
             </p>
           </div>
@@ -676,7 +676,7 @@ export function GuideConsole({
       <aside className="space-y-4">
         <div className="border border-line bg-surface p-4">
           <p className="eyebrow">{ui.corpus}</p>
-          <dl className="mt-3 space-y-2.5 text-[11.5px]">
+          <dl className="mt-3 space-y-2.5 text-[12px]">
             {[
               [ui.concepts, String(corpusStats.concepts)],
               [ui.sources, String(corpusStats.sources)],
@@ -685,11 +685,11 @@ export function GuideConsole({
             ].map(([label, value]) => (
               <div key={label} className="flex items-center justify-between gap-2 border-b border-line pb-2 last:border-0 last:pb-0">
                 <dt className="text-ink-3">{label}</dt>
-                <dd className="font-mono text-[9.5px] text-ink-2">{value}</dd>
+                <dd className="font-mono text-[11px] text-ink-2">{value}</dd>
               </div>
             ))}
           </dl>
-          <p className="mt-3 border-t border-line pt-2 font-mono text-[8px] uppercase leading-relaxed tracking-[0.06em] text-ink-3">
+          <p className="mt-3 border-t border-line pt-2 font-mono text-[11px] uppercase leading-relaxed tracking-[0.06em] text-ink-3">
             {isZh
               ? "语料库 v0.1 · 全部 L1 草稿"
               : "Corpus v0.1 · all L1 drafts"}
@@ -705,7 +705,7 @@ export function GuideConsole({
               isZh ? "评价文明或传统的优劣" : "Rank civilisations or traditions",
               isZh ? "自动发布 AI 生成的内容" : "Auto-publish AI-generated content",
             ].map((item) => (
-              <li key={item} className="flex gap-2 text-[11.5px] leading-relaxed text-ink-2">
+              <li key={item} className="flex gap-2 text-[12px] leading-relaxed text-ink-2">
                 <span className="mt-[0.55em] h-1 w-1 shrink-0 rounded-full bg-vermilion" />
                 {item}
               </li>
@@ -722,7 +722,7 @@ export function GuideConsole({
           </p>
           <Link
             href={localePath(locale, "/developers")}
-            className="mt-3 inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
+            className="mt-3 inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
           >
             {isZh ? "查看评测报告" : "See the evaluation report"}
             <ArrowUpRight size={9} strokeWidth={1.5} />

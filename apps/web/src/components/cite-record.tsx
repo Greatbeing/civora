@@ -67,7 +67,7 @@ export function CiteRecord({
         className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left"
       >
         <span>
-          <span className="block font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+          <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
             {isZh ? "引用" : "Cite"}
           </span>
           <span className="mt-0.5 block font-serif text-[13px] text-ink">
@@ -90,7 +90,7 @@ export function CiteRecord({
                 type="button"
                 onClick={() => setFormat(value)}
                 aria-pressed={format === value}
-                className={`border px-2 py-1 font-mono text-[8px] uppercase tracking-[0.06em] transition ${
+                className={`border px-2 py-1 font-mono text-[11px] uppercase tracking-[0.06em] transition ${
                   format === value
                     ? "border-ink bg-ink text-paper"
                     : "border-line text-ink-3 hover:border-line-strong hover:text-ink"
@@ -101,7 +101,7 @@ export function CiteRecord({
             ))}
           </div>
 
-          <pre className="mt-2 max-h-36 overflow-auto whitespace-pre-wrap break-words border border-line bg-paper p-2.5 font-mono text-[9.5px] leading-[1.7] text-ink-2">
+          <pre className="mt-2 max-h-36 overflow-auto whitespace-pre-wrap break-words border border-line bg-paper p-2.5 font-mono text-[11px] leading-[1.7] text-ink-2">
             {citations[format]}
           </pre>
 
@@ -109,7 +109,7 @@ export function CiteRecord({
             <button
               type="button"
               onClick={() => void copy(format)}
-              className="inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
+              className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 transition hover:text-vermilion"
             >
               {copied === format ? (
                 <Check size={10} strokeWidth={2} className="text-celadon" />
@@ -122,13 +122,13 @@ export function CiteRecord({
               <button
                 type="button"
                 onClick={download}
-                className="inline-flex items-center gap-1 font-mono text-[8px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-ink"
+                className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-ink"
               >
                 <Download size={10} strokeWidth={1.6} />
                 .bib
               </button>
             ) : (
-              <span className="font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+              <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                 {version}
               </span>
             )}

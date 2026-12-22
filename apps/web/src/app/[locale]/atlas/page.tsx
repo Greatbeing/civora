@@ -70,7 +70,7 @@ export default async function AtlasPage({
               ].map(([value, label]) => (
                 <div key={label}>
                   <dt className="font-serif text-[2rem] leading-none">{value}</dt>
-                  <dd className="mt-2 font-mono text-[9px] uppercase leading-[1.6] tracking-[0.08em] text-ink-3">
+                  <dd className="mt-2 font-mono text-[11px] uppercase leading-[1.6] tracking-[0.08em] text-ink-3">
                     {label}
                   </dd>
                 </div>
@@ -100,7 +100,7 @@ export default async function AtlasPage({
           </Link>
         </div>
 
-        <p className="mt-6 font-mono text-[9px] uppercase leading-relaxed tracking-[0.08em] text-ink-3">
+        <p className="mt-6 font-mono text-[11px] uppercase leading-relaxed tracking-[0.08em] text-ink-3">
           {ui.localProgress} · {isZh ? "内容许可 CC BY 4.0" : "Content licence CC BY 4.0"}
         </p>
       </section>

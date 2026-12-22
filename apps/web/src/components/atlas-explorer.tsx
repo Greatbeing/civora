@@ -105,7 +105,7 @@ export function AtlasExplorer({
                 </button>
               ) : null}
             </label>
-            <span className="shrink-0 font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3">
+            <span className="shrink-0 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
               {filtered.length} / {concepts.length}
             </span>
           </div>

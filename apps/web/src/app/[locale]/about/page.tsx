@@ -106,7 +106,7 @@ export default async function AboutPage({
                   ? "让世界彼此理解。"
                   : "A place for the world to understand one another."}
               </p>
-              <footer className="mt-3 font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+              <footer className="mt-3 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                 {isZh ? "项目宗旨" : "Project purpose"}
               </footer>
             </blockquote>
@@ -121,7 +121,7 @@ export default async function AboutPage({
             ].map(([value, label]) => (
               <div key={String(label)}>
                 <p className="font-serif text-[1.9rem] leading-none">{value}</p>
-                <p className="mt-2 font-mono text-[8px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
+                <p className="mt-2 font-mono text-[11px] uppercase leading-[1.5] tracking-[0.06em] text-ink-3">
                   {label}
                 </p>
               </div>
@@ -146,7 +146,7 @@ export default async function AboutPage({
           <ol>
             {principles.map((principle, index) => (
               <li key={principle.en} className="grid gap-3 border-t border-line py-5 first:border-t-0 first:pt-0 sm:grid-cols-[44px_1fr]">
-                <span className="font-mono text-[10px] text-vermilion">
+                <span className="font-mono text-[11px] text-vermilion">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <div>
@@ -223,13 +223,13 @@ export default async function AboutPage({
                     active ? "bg-vermilion/[0.04]" : ""
                   }`}
                 >
-                  <span className={`font-mono text-[10px] ${active ? "text-vermilion" : "text-ink-3"}`}>
+                  <span className={`font-mono text-[11px] ${active ? "text-vermilion" : "text-ink-3"}`}>
                     L{level}
                   </span>
                   <span className={`text-[12.5px] ${active ? "text-ink" : "text-ink-2"}`}>
                     {REVIEW_LEVELS[level]?.[locale] ?? `L${level}`}
                   </span>
-                  <span className="font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                     {level <= 1 ? (isZh ? "当前" : "current") : isZh ? "目标" : "target"}
                   </span>
                 </div>
@@ -242,7 +242,7 @@ export default async function AboutPage({
           <div className="border border-line bg-surface p-5">
             <Scale size={16} className="text-vermilion" strokeWidth={1.4} />
             <p className="mt-4 font-serif text-lg">{isZh ? "许可" : "Licensing"}</p>
-            <p className="mt-2 text-[11.5px] leading-[1.85] text-ink-3">
+            <p className="mt-2 text-[12px] leading-[1.85] text-ink-3">
               {isZh
                 ? "代码以 Apache-2.0 发布；项目原创文档与编辑内容以 CC BY 4.0 发布。第三方译文与研究著作仅作引用，权利状态逐条标注。"
                 : "Code under Apache-2.0; original documentation and editorial content under CC BY 4.0. Third-party translations and scholarship are quoted only, with per-item rights status."}
@@ -251,7 +251,7 @@ export default async function AboutPage({
           <div className="border border-line bg-surface p-5">
             <CircleSlash2 size={16} className="text-vermilion" strokeWidth={1.4} />
             <p className="mt-4 font-serif text-lg">{isZh ? "不做什么" : "What we refuse"}</p>
-            <p className="mt-2 text-[11.5px] leading-[1.85] text-ink-3">
+            <p className="mt-2 text-[12px] leading-[1.85] text-ink-3">
               {isZh
                 ? "不排名文明，不生成伪引文，不把 AI 输出当作传统本身的代言，不用「东方智慧」抹平内部争论。"
                 : "No civilizational ranking, no fabricated citations, no AI ventriloquising a tradition, no 'Eastern wisdom' that erases internal argument."}
@@ -260,14 +260,14 @@ export default async function AboutPage({
           <div className="border border-line bg-surface p-5">
             <GitFork size={16} className="text-vermilion" strokeWidth={1.4} />
             <p className="mt-4 font-serif text-lg">{isZh ? "参与" : "Take part"}</p>
-            <p className="mt-2 text-[11.5px] leading-[1.85] text-ink-3">
+            <p className="mt-2 text-[12px] leading-[1.85] text-ink-3">
               {isZh
                 ? "代码、内容与决策日志公开。带出处的纠错、译注与另一种解读都可以提交；重大修改需审校签核。"
                 : "Code, content and the decision log are public. Sourced corrections, translation notes and alternative readings are welcome; material changes need sign-off."}
             </p>
             <Link
               href={localePath(locale, "/dialogue")}
-              className="mt-3 inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2 underline-offset-4 hover:text-vermilion hover:underline"
+              className="mt-3 inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 underline-offset-4 hover:text-vermilion hover:underline"
             >
               {isZh ? "进入对话公地" : "Enter the commons"}
               <ArrowUpRight size={10} strokeWidth={1.6} />
@@ -276,7 +276,7 @@ export default async function AboutPage({
         </div>
 
         <div className="mt-8 flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="max-w-2xl text-[11.5px] leading-relaxed text-ink-3">
+          <p className="max-w-2xl text-[12px] leading-relaxed text-ink-3">
             {isZh
               ? "这是一个研究预览，由项目编辑台维护。所有内容均标注「审校中」；在专家审校完成前，请勿将其用于考试、临床、法律或宗教裁决。"
               : "This is a research preview maintained by the project editorial desk. Every record is marked in review. Until specialist review is complete, do not use it for examinations, clinical, legal or religious decisions."}
@@ -285,7 +285,7 @@ export default async function AboutPage({
             href="https://github.com/Greatbeing/civora"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2 hover:text-vermilion"
+            className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 hover:text-vermilion"
           >
             github.com/Greatbeing/civora
             <ArrowUpRight size={11} strokeWidth={1.6} />

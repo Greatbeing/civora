@@ -110,7 +110,7 @@ export default async function PathPage({
         <div className="wrap py-8 md:py-12">
           <Link
             href={localePath(locale, "/paths")}
-            className="inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
+            className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
           >
             <ArrowLeft size={10} strokeWidth={1.6} />
             {ui.paths}
@@ -129,7 +129,7 @@ export default async function PathPage({
                 {isZh ? path.subtitle_zh : path.subtitle_en}
               </p>
 
-              <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line pt-4 font-mono text-[8.5px] uppercase tracking-[0.05em] text-ink-3">
+              <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line pt-4 font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                 <span className="inline-flex items-center gap-1.5">
                   <Clock3 size={10} strokeWidth={1.6} />
                   {path.duration_minutes} {ui.minutes}
@@ -155,7 +155,7 @@ export default async function PathPage({
               <ul className="space-y-3 px-5 py-4">
                 {objectives.map((objective, objectiveIndex) => (
                   <li key={objective} className="grid grid-cols-[16px_1fr] gap-2 text-[12px] leading-[1.75] text-ink-2">
-                    <span className="font-mono text-[8px] text-vermilion">
+                    <span className="font-mono text-[11px] text-vermilion">
                       {String(objectiveIndex + 1).padStart(2, "0")}
                     </span>
                     {objective}
@@ -164,7 +164,7 @@ export default async function PathPage({
               </ul>
               <div className="border-t border-line px-5 py-3">
                 <p className="text-[11px] leading-relaxed text-ink-3">
-                  <span className="font-mono text-[8px] uppercase tracking-[0.06em] text-ink-3">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                     {isZh ? "适合" : "For"}
                   </span>
                   <br />

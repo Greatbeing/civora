@@ -46,7 +46,7 @@ function StatusPill({
 }) {
   return (
     <span
-      className={`inline-flex items-center gap-1.5 border px-2 py-0.5 font-mono text-[8.5px] uppercase tracking-[0.06em] ${
+      className={`inline-flex items-center gap-1.5 border px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.06em] ${
         STATUS_TONE[status] ?? STATUS_TONE.submitted
       }`}
     >
@@ -280,7 +280,7 @@ export function ContributionStudio({
             }`}
           >
             {ui.reviewQueue}
-            <span className="inline-flex min-w-4 items-center justify-center border border-line px-1 font-mono text-[8.5px]">
+            <span className="inline-flex min-w-4 items-center justify-center border border-line px-1 font-mono text-[11px]">
               {pending}
             </span>
             {tab === "queue" ? (
@@ -288,7 +288,7 @@ export function ContributionStudio({
             ) : null}
           </button>
         </div>
-        <p className="pb-3 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+        <p className="pb-3 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
           {STATIC_EXPORT
             ? isZh
               ? "静态预览 · 审校只读"
@@ -312,7 +312,7 @@ export function ContributionStudio({
                   <CheckCircle2 size={15} strokeWidth={1.6} />
                   {isZh ? "已进入审校队列" : "Submitted for review"}
                 </p>
-                <p className="mt-1 font-mono text-[9px] text-ink-3">{success.id}</p>
+                <p className="mt-1 font-mono text-[11px] text-ink-3">{success.id}</p>
                 <div className="mt-3 flex items-center gap-3">
                   <button
                     type="button"
@@ -320,14 +320,14 @@ export function ContributionStudio({
                       setTab("queue");
                       setSuccess(null);
                     }}
-                    className="font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2 underline underline-offset-4 hover:text-vermilion"
+                    className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 underline underline-offset-4 hover:text-vermilion"
                   >
                     {ui.reviewQueue}
                   </button>
                   <button
                     type="button"
                     onClick={() => setSuccess(null)}
-                    className="font-mono text-[9px] uppercase tracking-[0.06em] text-ink-3 hover:text-ink"
+                    className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 hover:text-ink"
                   >
                     {isZh ? "继续提交" : "Submit another"}
                   </button>
@@ -410,7 +410,7 @@ export function ContributionStudio({
                 }
                 className="mt-1.5 w-full resize-y border border-line bg-paper px-3 py-2.5 text-[13px] leading-relaxed outline-none placeholder:text-ink-3 focus:border-vermilion/70"
               />
-              <span className="mt-1 block text-right font-mono text-[8px] text-ink-3">
+              <span className="mt-1 block text-right font-mono text-[11px] text-ink-3">
                 {body.length} / 2000
               </span>
             </label>
@@ -453,11 +453,11 @@ export function ContributionStudio({
                 onChange={(event) => setConsent(event.target.checked)}
                 className="mt-1 h-3.5 w-3.5 accent-[var(--vermilion)]"
               />
-              <span className="text-[11.5px] leading-relaxed text-ink-3">{ui.consent}</span>
+              <span className="text-[12px] leading-relaxed text-ink-3">{ui.consent}</span>
             </label>
 
             {formError ? (
-              <p className="mt-3 flex items-center gap-2 border border-vermilion/30 bg-vermilion/[0.04] px-3 py-2 text-[11.5px] text-vermilion">
+              <p className="mt-3 flex items-center gap-2 border border-vermilion/30 bg-vermilion/[0.04] px-3 py-2 text-[12px] text-vermilion">
                 <AlertCircle size={12} strokeWidth={1.6} />
                 {formError}
               </p>
@@ -494,7 +494,7 @@ export function ContributionStudio({
                   isZh ? "AI 不参与采纳决定，也不改写你的原文。" : "AI does not decide acceptance and does not rewrite your text.",
                 ].map((item, index) => (
                   <li key={item} className="grid grid-cols-[18px_1fr] gap-2 text-[12px] leading-relaxed text-ink-2">
-                    <span className="font-mono text-[9px] text-vermilion">0{index + 1}</span>
+                    <span className="font-mono text-[11px] text-vermilion">0{index + 1}</span>
                     {item}
                   </li>
                 ))}
@@ -503,7 +503,7 @@ export function ContributionStudio({
 
             <div className="border border-line bg-paper-deep p-5">
               <p className="eyebrow">{isZh ? "演示边界" : "Demo boundary"}</p>
-              <p className="mt-2 text-[11.5px] leading-[1.85] text-ink-3">
+              <p className="mt-2 text-[12px] leading-[1.85] text-ink-3">
                 {isZh
                   ? "这条流程把贡献写入当前实例的本地 JSON 文件，用于展示「提交 → 审校 → 决定历史」的状态机。贡献提交没有身份认证或反滥用；审校写入默认关闭，只有服务器配置了单一操作员凭证时才可执行。它不是用户账户、角色系统或生产审校，不能直接用于真实社区。"
                   : "This workflow writes to a local JSON file in the running instance to demonstrate the submit → review → decision-history state machine. Contribution submissions have no authentication or abuse protection. Review writes are closed by default and work only when the server is configured with a single operator credential. This is not a user account, role system or production moderation, and must not be used for a real community as-is."}
@@ -513,7 +513,7 @@ export function ContributionStudio({
 
             <div className="border border-line bg-surface p-5">
               <p className="eyebrow">{isZh ? "可以提交什么" : "What to contribute"}</p>
-              <p className="mt-2 text-[11.5px] leading-[1.85] text-ink-3">
+              <p className="mt-2 text-[12px] leading-[1.85] text-ink-3">
                 {isZh
                   ? "可核查的纠错、译注、另一种有依据的解读，或一个明确的问题。请勿提交受版权保护的长篇译文、个人数据或未经同意的他人观点。"
                   : "Checkable corrections, translation notes, defensible alternative readings, or a precise question. Do not submit long copyrighted translations, personal data, or others' views without consent."}
@@ -522,7 +522,7 @@ export function ContributionStudio({
                 href="https://github.com/Greatbeing/civora/blob/main/CONTRIBUTING.md"
                 target="_blank"
                 rel="noreferrer"
-                className="mt-3 inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2 underline-offset-4 hover:text-vermilion hover:underline"
+                className="mt-3 inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 underline-offset-4 hover:text-vermilion hover:underline"
               >
                 {isZh ? "完整贡献指南" : "Full contribution guide"}
                 <ChevronDown size={10} className="-rotate-90" />
@@ -548,7 +548,7 @@ export function ContributionStudio({
                   className="mt-1.5 w-full border border-line bg-paper px-3 py-2.5 font-mono text-[11px] outline-none placeholder:text-ink-3 focus:border-vermilion/70"
                 />
               </label>
-              <p className="mt-2 text-[10.5px] leading-relaxed text-ink-3">
+              <p className="mt-2 text-[11px] leading-relaxed text-ink-3">
                 {isZh
                   ? "仅用于本地演示的单一操作员写入；不是用户登录，也不会保存到浏览器存储。"
                   : "For local single-operator writes only. This is not a user login and is not saved to browser storage."}
@@ -563,7 +563,7 @@ export function ContributionStudio({
               <button
                 type="button"
                 onClick={() => void loadQueue()}
-                className="font-mono text-[9px] uppercase tracking-[0.06em] text-vermilion underline"
+                className="font-mono text-[11px] uppercase tracking-[0.06em] text-vermilion underline"
               >
                 {ui.retry}
               </button>
@@ -585,7 +585,7 @@ export function ContributionStudio({
           ) : (
             <div className="space-y-3">
               {reviewError ? (
-                <p className="border border-vermilion/30 bg-vermilion/[0.04] px-3 py-2 text-[11.5px] text-vermilion">
+                <p className="border border-vermilion/30 bg-vermilion/[0.04] px-3 py-2 text-[12px] text-vermilion">
                   {reviewError}
                 </p>
               ) : null}
@@ -605,19 +605,19 @@ export function ContributionStudio({
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-4 py-2.5">
                       <div className="flex flex-wrap items-center gap-2">
                         <StatusPill status={contribution.status} locale={locale} />
-                        <span className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+                        <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                           {CONTRIBUTION_TYPES[contribution.type]?.[locale] ?? contribution.type}
                         </span>
-                        <span className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+                        <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                           {concept?.label ?? contribution.concept_id}
                         </span>
                         {contribution.seed ? (
-                          <span className="border border-line px-1.5 py-0.5 font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                          <span className="border border-line px-1.5 py-0.5 font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                             {ui.readOnlySeed}
                           </span>
                         ) : null}
                       </div>
-                      <span className="inline-flex items-center gap-1 font-mono text-[8px] text-ink-3">
+                      <span className="inline-flex items-center gap-1 font-mono text-[11px] text-ink-3">
                         <Clock size={9} strokeWidth={1.5} />
                         {formatDate(locale, contribution.created_at)}
                       </span>
@@ -631,22 +631,22 @@ export function ContributionStudio({
                         {contribution.body}
                       </p>
                       <div className="mt-3 border-l-2 border-line pl-3">
-                        <p className="font-mono text-[8px] uppercase tracking-[0.08em] text-ink-3">
+                        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                           {ui.evidence}
                         </p>
-                        <p className="mt-1 text-[11.5px] leading-relaxed text-ink-2">
+                        <p className="mt-1 text-[12px] leading-relaxed text-ink-2">
                           {contribution.evidence}
                         </p>
                       </div>
 
                       <details className="mt-3 border-t border-line pt-2.5">
-                        <summary className="cursor-pointer list-none font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 hover:text-ink">
+                        <summary className="cursor-pointer list-none font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 hover:text-ink">
                           {ui.reviewHistory} · {contribution.history.length}
                         </summary>
                         <ol className="mt-2 space-y-2">
                           {contribution.history.map((entry, index) => (
-                            <li key={`${entry.at}-${index}`} className="flex gap-3 text-[10.5px] leading-relaxed">
-                              <span className="w-20 shrink-0 font-mono text-[8px] text-ink-3">
+                            <li key={`${entry.at}-${index}`} className="flex gap-3 text-[11px] leading-relaxed">
+                              <span className="w-20 shrink-0 font-mono text-[11px] text-ink-3">
                                 {formatDate(locale, entry.at)}
                               </span>
                               <span>
@@ -674,7 +674,7 @@ export function ContributionStudio({
                               }))
                             }
                             placeholder={ui.reviewerNote}
-                            className="w-full border border-line bg-paper px-2.5 py-2 text-[11.5px] outline-none placeholder:text-ink-3 focus:border-vermilion/70"
+                            className="w-full border border-line bg-paper px-2.5 py-2 text-[12px] outline-none placeholder:text-ink-3 focus:border-vermilion/70"
                           />
                           <div className="mt-2 flex flex-wrap gap-2">
                             {(
@@ -704,7 +704,7 @@ export function ContributionStudio({
                                       : undefined
                                 }
                                 onClick={() => void review(contribution.id, decision)}
-                                className={`inline-flex items-center gap-1.5 border px-2.5 py-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] transition disabled:opacity-40 ${
+                                className={`inline-flex items-center gap-1.5 border px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.06em] transition disabled:opacity-40 ${
                                   tone === "celadon"
                                     ? "border-celadon/40 text-celadon hover:bg-celadon/[0.08]"
                                     : tone === "gold"

@@ -77,7 +77,7 @@ function SectionHeader({
   return (
     <div className="flex flex-wrap items-baseline justify-between gap-3">
       <div className="flex items-baseline gap-4">
-        <span className="font-mono text-[9.5px] tracking-[0.1em] text-vermilion">
+        <span className="font-mono text-[11px] tracking-[0.1em] text-vermilion">
           {index}
         </span>
         <h2 className="font-serif text-[1.65rem] leading-tight md:text-[1.9rem]">
@@ -86,7 +86,7 @@ function SectionHeader({
         </h2>
       </div>
       {note ? (
-        <span className="font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3">
+        <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
           {note}
         </span>
       ) : null}
@@ -116,10 +116,10 @@ function PassageBlock({
   return (
     <article className="border border-line bg-surface p-5 md:p-7">
       <div className="flex items-start justify-between gap-4">
-        <p className="font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-3">
+        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
           {passage.locator}
         </p>
-        <span className="border border-line px-2 py-0.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+        <span className="border border-line px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
           {isZh ? "项目工作译文" : "Working translation"}
         </span>
       </div>
@@ -135,7 +135,7 @@ function PassageBlock({
 
       {translationNote ? (
         <div className="mt-5 border-t border-line pt-4">
-          <p className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+          <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
             {UI[locale].translationNote}
           </p>
           <p className="mt-1.5 text-[12px] leading-[1.8] text-ink-3">{translationNote}</p>
@@ -146,7 +146,7 @@ function PassageBlock({
         <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-line pt-4">
           <SourceTypeLabel type={source.source_type} locale={locale} />
           <span className="text-ink-3">·</span>
-          <span className="text-[11.5px] text-ink-2">
+          <span className="text-[12px] text-ink-2">
             {source.creator_or_translator ?? source.title}
           </span>
           {source.url ? (
@@ -154,7 +154,7 @@ function PassageBlock({
               href={source.url}
               target="_blank"
               rel="noreferrer"
-              className="ml-auto inline-flex items-center gap-1 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
+              className="ml-auto inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
             >
               {UI[locale].openSource}
               <ArrowUpRight size={10} strokeWidth={1.5} />
@@ -233,7 +233,7 @@ export default async function ConceptPage({
         <div className="wrap py-8 md:py-12">
           <nav
             aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-2 font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3"
+            className="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3"
           >
             <Link
               href={localePath(locale, "/atlas")}
@@ -270,7 +270,7 @@ export default async function ConceptPage({
                     showGlyph
                   />
                   <StatusBadge status={concept.editorial.status} locale={locale} />
-                  <span className="font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                     {concept.id}
                   </span>
                 </div>
@@ -279,7 +279,7 @@ export default async function ConceptPage({
                   <span className="display text-[clamp(2.4rem,5vw,4rem)]">{title}</span>
                   <span className="font-serif text-xl text-ink-3">{secondary}</span>
                 </h1>
-                <p className="mt-2 font-mono text-[10.5px] uppercase tracking-[0.12em] text-ink-3">
+                <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-3">
                   {concept.labels.transliteration}
                   {concept.labels.aliases?.length
                     ? ` · ${concept.labels.aliases.join(" · ")}`
@@ -313,11 +313,11 @@ export default async function ConceptPage({
                 </div>
                 <div className="flex items-center justify-between gap-3 py-2.5">
                   <dt className="text-ink-3">{ui.version}</dt>
-                  <dd className="font-mono text-[10px]">v{concept.version}</dd>
+                  <dd className="font-mono text-[11px]">v{concept.version}</dd>
                 </div>
                 <div className="flex items-center justify-between gap-3 py-2.5">
                   <dt className="text-ink-3">{ui.updated}</dt>
-                  <dd className="font-mono text-[10px]">
+                  <dd className="font-mono text-[11px]">
                     {formatDate(locale, concept.editorial.last_reviewed_at)}
                   </dd>
                 </div>
@@ -338,7 +338,7 @@ export default async function ConceptPage({
                   {ui.ask}
                   <Sparkles size={13} strokeWidth={1.5} />
                 </Link>
-                <p className="mt-2 text-center font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+                <p className="mt-2 text-center font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                   {ui.modelNone}
                 </p>
               </div>
@@ -347,7 +347,7 @@ export default async function ConceptPage({
 
           {concept.scope_notes?.length ? (
             <div className="mt-8 flex flex-wrap items-start gap-x-3 gap-y-2 border-t border-line pt-5">
-              <span className="font-mono text-[9px] uppercase tracking-[0.08em] text-vermilion">
+              <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-vermilion">
                 {ui.scopeNotes}
               </span>
               <ul className="flex flex-1 flex-col gap-2">
@@ -401,7 +401,7 @@ export default async function ConceptPage({
                   />
                 ))}
               </div>
-              <p className="mt-4 text-[11.5px] leading-relaxed text-ink-3">
+              <p className="mt-4 text-[12px] leading-relaxed text-ink-3">
                 {isZh
                   ? "引文使用公共领域原文。英文为项目工作译文，非出版译本；译文注释用于说明有争议的措辞，而非替代学术翻译。"
                   : "Quotations use public-domain primary text. English renderings are project working translations, not published translations; notes disclose contested wording rather than replacing scholarly translation."}
@@ -427,7 +427,7 @@ export default async function ConceptPage({
                       <ClaimTypeChip type={interpretation.claim_type} locale={locale} />
                       <ClaimStatusChip status={interpretation.status} locale={locale} />
                       {interpretation.author_or_school ? (
-                        <span className="font-mono text-[9px] uppercase tracking-[0.06em] text-ink-3">
+                        <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                           {isZh
                             ? interpretation.author_or_school_zh ??
                               interpretation.author_or_school
@@ -442,7 +442,7 @@ export default async function ConceptPage({
                     </p>
                     {interpretation.alternatives?.length ? (
                       <div className="mt-4 border-t border-line pt-3">
-                        <p className="font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3">
+                        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                           {isZh ? "其他读法" : "Alternative readings"}
                         </p>
                         <ul className="mt-2 space-y-1.5">
@@ -453,7 +453,7 @@ export default async function ConceptPage({
                           ).map((alternative) => (
                             <li
                               key={alternative}
-                              className="flex gap-2 text-[11.5px] leading-relaxed text-ink-3"
+                              className="flex gap-2 text-[12px] leading-relaxed text-ink-3"
                             >
                               <span className="mt-[0.5em] h-1 w-1 shrink-0 rounded-full bg-line-strong" />
                               {alternative}
@@ -470,7 +470,7 @@ export default async function ConceptPage({
                           <a
                             key={sourceId}
                             href="#sources"
-                            className="inline-flex max-w-full items-center gap-1 border border-line bg-paper px-2 py-1 font-mono text-[8.5px] text-ink-3 transition hover:border-line-strong hover:text-ink"
+                            className="inline-flex max-w-full items-center gap-1 border border-line bg-paper px-2 py-1 font-mono text-[11px] text-ink-3 transition hover:border-line-strong hover:text-ink"
                           >
                             <span className="text-vermilion">§</span>
                             <span className="truncate">{source.title}</span>
@@ -504,7 +504,7 @@ export default async function ConceptPage({
                   <article key={comparison.id} className="border border-line bg-surface">
                     <div className="border-b border-line p-5 md:p-6">
                       <div className="flex flex-wrap items-center justify-between gap-2">
-                        <p className="font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3">
+                        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                           {isZh
                           ? comparison.compared_concept_zh ??
                             comparison.compared_concept
@@ -522,7 +522,7 @@ export default async function ConceptPage({
 
                     <div className="grid divide-y divide-line md:grid-cols-3 md:divide-x md:divide-y-0">
                       <div className="p-5">
-                        <p className="font-mono text-[9px] uppercase tracking-[0.08em] text-celadon">
+                        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-celadon">
                           {ui.similarities}
                         </p>
                         <ul className="mt-3 space-y-2">
@@ -538,7 +538,7 @@ export default async function ConceptPage({
                         </ul>
                       </div>
                       <div className="p-5">
-                        <p className="font-mono text-[9px] uppercase tracking-[0.08em] text-ink-3">
+                        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                           {ui.differences}
                         </p>
                         <ul className="mt-3 space-y-2">
@@ -554,7 +554,7 @@ export default async function ConceptPage({
                         </ul>
                       </div>
                       <div className="bg-vermilion/[0.035] p-5">
-                        <p className="font-mono text-[9px] uppercase tracking-[0.08em] text-vermilion">
+                        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-vermilion">
                           {ui.burden}
                         </p>
                         <ul className="mt-3 space-y-2">
@@ -573,7 +573,7 @@ export default async function ConceptPage({
                     </div>
 
                     <div className="flex flex-wrap items-center gap-2 border-t border-line px-5 py-3">
-                      <span className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                         {ui.sources}
                       </span>
                       {comparison.source_reference_ids.map((sourceId) => {
@@ -583,7 +583,7 @@ export default async function ConceptPage({
                           <a
                             key={sourceId}
                             href="#sources"
-                            className="font-mono text-[8.5px] text-ink-3 underline-offset-2 hover:text-vermilion hover:underline"
+                            className="font-mono text-[11px] text-ink-3 underline-offset-2 hover:text-vermilion hover:underline"
                           >
                             {source.title}
                           </a>
@@ -591,12 +591,12 @@ export default async function ConceptPage({
                       })}
                       <Link
                         href={localePath(locale, `/compare/${comparison.id}`)}
-                        className="ml-auto inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-vermilion underline-offset-2 hover:underline"
+                        className="ml-auto inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-vermilion underline-offset-2 hover:underline"
                       >
                         {isZh ? "在对照室细读" : "Read in the Comparison Room"}
                         <ArrowUpRight size={9} strokeWidth={1.7} />
                       </Link>
-                      <span className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                         {COMPARISON_STATUS[comparison.status]?.[locale]}
                       </span>
                     </div>
@@ -619,14 +619,14 @@ export default async function ConceptPage({
                   <li key={source.id} className="bg-surface p-4 md:p-5">
                     <div className="flex flex-wrap items-start justify-between gap-3">
                       <div className="flex min-w-0 gap-3">
-                        <span className="mt-0.5 font-mono text-[9px] text-ink-3">
+                        <span className="mt-0.5 font-mono text-[11px] text-ink-3">
                           {String(sourceIndex + 1).padStart(2, "0")}
                         </span>
                         <div className="min-w-0">
                           <p className="font-serif text-[14.5px] leading-snug text-ink">
                             {source.title}
                           </p>
-                          <p className="mt-1 text-[11.5px] leading-relaxed text-ink-3">
+                          <p className="mt-1 text-[12px] leading-relaxed text-ink-3">
                             {source.creator_or_translator}
                             {source.publication_details
                               ? ` · ${source.publication_details}`
@@ -635,7 +635,7 @@ export default async function ConceptPage({
                           <div className="mt-2 flex flex-wrap items-center gap-2">
                             <SourceTypeLabel type={source.source_type} locale={locale} />
                             {source.locator ? (
-                              <span className="font-mono text-[8.5px] text-ink-3">
+                              <span className="font-mono text-[11px] text-ink-3">
                                 {source.locator}
                               </span>
                             ) : null}
@@ -645,7 +645,7 @@ export default async function ConceptPage({
                                 href={source.url}
                                 target="_blank"
                                 rel="noreferrer"
-                                className="inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
+                                className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 transition hover:text-vermilion"
                               >
                                 <ExternalLink size={9} strokeWidth={1.5} />
                                 {isZh ? "查看" : "Open"}
@@ -659,7 +659,7 @@ export default async function ConceptPage({
                       {(isZh ? source.supports_zh ?? source.supports : source.supports).map((support) => (
                         <li
                           key={support}
-                          className="font-mono text-[8.5px] uppercase tracking-[0.04em] text-ink-3"
+                          className="font-mono text-[11px] uppercase tracking-[0.04em] text-ink-3"
                         >
                           ↳ {support}
                         </li>
@@ -696,7 +696,7 @@ export default async function ConceptPage({
                   const note = isZh ? relation.note_zh : relation.note_en;
                   const content = (
                     <>
-                      <p className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+                      <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                         {relation.type.replaceAll("_", " ")}
                       </p>
                       <p className="mt-1 font-serif text-[15px] text-ink">
@@ -708,7 +708,7 @@ export default async function ConceptPage({
                         ) : null}
                       </p>
                       {note ? (
-                        <p className="mt-1 text-[11.5px] leading-relaxed text-ink-3">
+                        <p className="mt-1 text-[12px] leading-relaxed text-ink-3">
                           {note}
                         </p>
                       ) : null}
@@ -722,7 +722,7 @@ export default async function ConceptPage({
                           className="card block h-full p-4"
                         >
                           {content}
-                          <span className="mt-2 inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+                          <span className="mt-2 inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                             {isZh ? "打开记录" : "Open record"}
                             <ArrowUpRight size={9} strokeWidth={1.5} />
                           </span>
@@ -798,7 +798,7 @@ export default async function ConceptPage({
                 </dl>
                 <Link
                   href={localePath(locale, "/dialogue")}
-                  className="mt-4 inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.08em] text-ink-2 underline-offset-4 hover:text-vermilion hover:underline"
+                  className="mt-4 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-2 underline-offset-4 hover:text-vermilion hover:underline"
                 >
                   {isZh ? "提交纠错或译注" : "Submit a correction or note"}
                   <ArrowUpRight size={10} strokeWidth={1.5} />
@@ -830,12 +830,12 @@ export default async function ConceptPage({
 
             <div className="border border-line bg-surface p-4">
               <p className="eyebrow">{isZh ? "语言与翻译" : "Language and translation"}</p>
-              <p className="mt-2 text-[11.5px] leading-[1.8] text-ink-3">
+              <p className="mt-2 text-[12px] leading-[1.8] text-ink-3">
                 {isZh
                   ? "关键术语保留汉字、拼音与多种英译。工作译文由项目撰写，并在争议处加注。"
                   : "Key terms keep characters, pinyin and multiple English renderings. Working translations are project-authored, with contested points annotated."}
               </p>
-              <p className="mt-3 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3">
+              <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
                 zh-Hans ↔ en · {concept.passages?.length ?? 0}{" "}
                 {isZh ? "段对读" : "parallel passages"}
               </p>
@@ -876,7 +876,7 @@ export default async function ConceptPage({
                 />
               ) : null}
               <div className={direction === "next" ? "flex-1" : ""}>
-                <p className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+                <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                   {direction === "previous" ? ui.previous : ui.next}
                 </p>
                 <p className="mt-1 font-serif text-xl">

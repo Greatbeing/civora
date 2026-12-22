@@ -213,6 +213,7 @@ export default async function HomePage({
           sources: previewConcept.source_references.length,
           level: `L${previewConcept.editorial.review_level}`,
         }}
+        previewHref={localePath(locale, `/atlas/${previewConcept.id}`)}
         copy={{
           eyebrow: strings.preview,
           h1a: strings.h1a,
@@ -221,10 +222,6 @@ export default async function HomePage({
           atlas: strings.ctaAtlas,
           bridge: strings.ctaBridge,
           scroll: isZh ? "向下 · 进入会客厅" : "Scroll · enter the commons",
-          figure: "FIG. 01",
-          caption: isZh
-            ? "一条线，回到源头。"
-            : "One line, returning to the source.",
           corpusLabel: strings.corpusLabel,
         }}
       />

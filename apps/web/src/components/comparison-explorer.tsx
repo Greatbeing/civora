@@ -96,7 +96,7 @@ export function ComparisonExplorer({
       </div>
 
       <div className="mt-4 flex items-center justify-between gap-3">
-        <p className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
           {filtered.length} / {entries.length} {isZh ? "份档案" : "dossiers"}
         </p>
         {tradition !== "all" || query ? (
@@ -106,7 +106,7 @@ export function ComparisonExplorer({
               setTradition("all");
               setQuery("");
             }}
-            className="font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-3 underline-offset-4 hover:text-vermilion hover:underline"
+            className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3 underline-offset-4 hover:text-vermilion hover:underline"
           >
             {ui.resetFilters}
           </button>
@@ -125,11 +125,11 @@ export function ComparisonExplorer({
               className="group relative flex flex-col border border-line bg-surface transition hover:border-line-strong"
             >
               <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-2.5">
-                <span className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-ink-3">
+                <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
                   CMP—{String(entry.ordinal).padStart(2, "0")}
                 </span>
                 <div className="flex items-center gap-2">
-                  <span className="font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                     {TRADITIONS[entry.tradition]?.[locale] ?? entry.tradition}
                   </span>
                   <ComparisonStatusChip status={entry.status} locale={locale} />
@@ -146,7 +146,7 @@ export function ComparisonExplorer({
                   {entry.question}
                 </p>
 
-                <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-[8px] uppercase tracking-[0.05em] text-ink-3">
+                <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                   <span>
                     {entry.counts.similarities} {isZh ? "相似" : "similarities"}
                   </span>
@@ -159,10 +159,10 @@ export function ComparisonExplorer({
                 </div>
 
                 <div className="mt-4 border-l-2 border-vermilion/50 pl-3">
-                  <p className="font-mono text-[8px] uppercase tracking-[0.08em] text-vermilion">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-vermilion">
                     {ui.burden}
                   </p>
-                  <p className="mt-1 line-clamp-2 text-[11.5px] leading-[1.7] text-ink-3">
+                  <p className="mt-1 line-clamp-2 text-[12px] leading-[1.7] text-ink-3">
                     {entry.firstLimit}
                   </p>
                 </div>
@@ -173,13 +173,13 @@ export function ComparisonExplorer({
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center border border-line bg-paper font-serif text-[11px] text-vermilion">
                     {entry.ownerGlyph}
                   </span>
-                  <span className="truncate font-mono text-[8.5px] uppercase tracking-[0.05em] text-ink-3">
+                  <span className="truncate font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
                     {isZh ? "自" : "from"} {entry.ownerLabel}
                   </span>
                 </span>
                 <Link
                   href={entry.href}
-                  className="inline-flex shrink-0 items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2 transition group-hover:text-vermilion"
+                  className="inline-flex shrink-0 items-center gap-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2 transition group-hover:text-vermilion"
                 >
                   {isZh ? "打开档案" : "Open dossier"}
                   <ArrowUpRight size={10} strokeWidth={1.6} />
