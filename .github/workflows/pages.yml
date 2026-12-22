@@ -54,34 +54,25 @@ jobs:
         env:
           STATIC_EXPORT: "1"
           NEXT_PUBLIC_STATIC_EXPORT: "1"
-          NEXT_PUBLIC_BASE_PATH: "/${{ github.event.repository.name }}"
-          NEXT_PUBLIC_SITE_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
-        run: npm run build
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          owner="${GITHUB_REPOSITORY%%/*}"
+          repository="${GITHUB_REPOSITORY#*/}"
+          owner="${owner,,}"
+          export NEXT_PUBLIC_BASE_PATH="/${repository}"
+          export NEXT_PUBLIC_SITE_URL="https://${owner}.github.io/${repository}"
+          npm run build
 
       - name: Verify Pages paths
         env:
-          PAGES_BASE_PATH: "/${{ github.event.repository.name }}"
-          PAGES_SITE_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
-          test -f apps/web/out/index.html
-          test -f apps/web/out/zh/index.html
-          test -f apps/web/out/en/index.html
-          test -f apps/web/out/zh/questions/not-enough/index.html
-          test -f apps/web/out/en/questions/not-enough/index.html
-          test -f apps/web/out/art/hero-ink.jpg
-          test -f apps/web/out/sitemap.xml
-          test -f apps/web/out/robots.txt
-          test -f apps/web/out/404.html
-          grep -Fq 'url=./zh/' apps/web/out/index.html
-          grep -Fq "$PAGES_BASE_PATH/_next/" apps/web/out/zh/index.html
-          grep -Fq "$PAGES_BASE_PATH/art/hero-ink.jpg" apps/web/out/zh/index.html
-          grep -Fq "$PAGES_SITE_URL/zh" apps/web/out/zh/index.html
-          grep -Fq "$PAGES_SITE_URL/zh/questions/not-enough" apps/web/out/zh/questions/not-enough/index.html
-          grep -Fq "$PAGES_SITE_URL/sitemap.xml" apps/web/out/robots.txt
-          if grep -R -Fq 'ai-civilization-dialogue' apps/web/out --include='*.html' --include='*.xml' --include='*.txt'; then
-            echo "A stale pre-rename repository path remains in the Pages artifact."
-            exit 1
-          fi
+          owner="${GITHUB_REPOSITORY%%/*}"
+          repository="${GITHUB_REPOSITORY#*/}"
+          owner="${owner,,}"
+          export PAGES_BASE_PATH="/${repository}"
+          export PAGES_SITE_URL="https://${owner}.github.io/${repository}"
+          node scripts/verify-pages-export.mjs
 
       - name: Prepare Pages artifact
         run: |
