@@ -4,7 +4,7 @@ import { BrandMark } from "./brand-mark";
 import type { Locale } from "@/lib/site";
 import { BRAND, NAV, STATIC_EXPORT, localePath } from "@/lib/site";
 
-const REPO = "https://github.com/Greatbeing/ai-civilization-dialogue";
+const REPO = "https://github.com/Greatbeing/civora";
 
 export function Footer({ locale }: { locale: Locale }) {
   const isZh = locale === "zh";

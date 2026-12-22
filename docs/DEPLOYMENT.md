@@ -1,6 +1,6 @@
 # Deployment boundaries
 
-Last updated: 2026-12-15
+Last updated: 2026-12-22
 
 East-West Commons has two runtimes with deliberately different capabilities. Do not describe the GitHub Pages edition as a full service, and do not treat the local server edition as production.
 
@@ -24,6 +24,7 @@ The Pages workflow removes `apps/web/src/app/api` and `apps/web/src/proxy.ts` fr
 ## Deployment policy
 
 - **Only `main` deploys the public Pages site.** `.github/workflows/pages.yml` triggers on `push` to `main` and manual dispatch, and its deploy job is additionally guarded by `github.ref == 'refs/heads/main'`.
+- The Pages workflow derives `NEXT_PUBLIC_BASE_PATH` and `NEXT_PUBLIC_SITE_URL` from the current GitHub owner and repository name. `apps/web/next.config.ts` consumes the same base-path variable that prefixes public assets; the root locale redirect is relative. Keep these in sync if the site moves to a custom domain or root-hosted Pages site.
 - Pull requests and other branches run `.github/workflows/ci.yml` only: dependency install, TypeScript, tests and a production build. They must not publish.
 - The `github-pages` environment has a deployment branch policy configured in repository settings. The workflow guard is defence in depth, not a substitute for that setting.
 - The build before deployment runs the typecheck and test suite. A failing check blocks the static build and therefore blocks deployment.
@@ -63,8 +64,8 @@ npm run audit:content   # exits non-zero on structural content errors
 rm -rf apps/web/src/app/api apps/web/src/proxy.ts
 sed -i '/export const dynamic = "force-dynamic";/d' 'apps/web/src/app/[locale]/dialogue/page.tsx'
 STATIC_EXPORT=1 NEXT_PUBLIC_STATIC_EXPORT=1 \
-  NEXT_PUBLIC_BASE_PATH=/ai-civilization-dialogue \
-  NEXT_PUBLIC_SITE_URL=https://greatbeing.github.io/ai-civilization-dialogue \
+  NEXT_PUBLIC_BASE_PATH=/civora \
+  NEXT_PUBLIC_SITE_URL=https://greatbeing.github.io/civora \
   npm run build
 ```
 

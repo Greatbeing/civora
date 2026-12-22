@@ -282,12 +282,12 @@ export default async function AboutPage({
               : "This is a research preview maintained by the project editorial desk. Every record is marked in review. Until specialist review is complete, do not use it for examinations, clinical, legal or religious decisions."}
           </p>
           <a
-            href="https://github.com/Greatbeing/ai-civilization-dialogue"
+            href="https://github.com/Greatbeing/civora"
             target="_blank"
             rel="noreferrer"
             className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.06em] text-ink-2 hover:text-vermilion"
           >
-            github.com/Greatbeing/ai-civilization-dialogue
+            github.com/Greatbeing/civora
             <ArrowUpRight size={11} strokeWidth={1.6} />
           </a>
         </div>

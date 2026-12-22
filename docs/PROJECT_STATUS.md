@@ -1,10 +1,10 @@
 # Project Status
 
-Last updated: 2026-12-15
+Last updated: 2026-12-22
 
 ## Current stage
 
-Working bilingual research preview with an ordinary-reader front door. The **Human Questions** layer at `/questions` now opens with three short bilingual readings before the atlas; the web application, content records, grounded guide, learning paths and contribution review demo run from this repository. A static reading edition is live at [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/); only `main` deploys it, through `.github/workflows/pages.yml`. The server edition (guide API, contribution API, review API) runs locally and has no production hosting. Review writes are fail-closed unless a server operator credential is configured; this is a single-operator bridge, not user authentication. No user accounts or production moderation system exists yet, and no record has completed specialist (L3) or community (L4) review.
+Working bilingual research preview with an ordinary-reader front door. The **Human Questions** layer at `/questions` now opens with three short bilingual readings before the atlas; the web application, content records, grounded guide, learning paths and contribution review demo run from this repository. A static reading edition is live at [greatbeing.github.io/civora](https://greatbeing.github.io/civora/); only `main` deploys it, through `.github/workflows/pages.yml`, which derives the Pages base path from the current repository name. The server edition (guide API, contribution API, review API) runs locally and has no production hosting. Review writes are fail-closed unless a server operator credential is configured; this is a single-operator bridge, not user authentication. No user accounts or production moderation system exists yet, and no record has completed specialist (L3) or community (L4) review.
 
 ## Shipped in code
 

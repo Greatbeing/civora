@@ -810,7 +810,7 @@ export default async function HomePage({
             </div>
             <div className="flex flex-col gap-3 lg:items-end">
               <Link
-                href="https://github.com/Greatbeing/ai-civilization-dialogue/blob/main/CONTRIBUTING.md"
+                href="https://github.com/Greatbeing/civora/blob/main/CONTRIBUTING.md"
                 target="_blank"
                 rel="noreferrer"
                 className="btn w-full border-[#f4efe3]/30 bg-[#f4efe3] text-[#191712] hover:bg-vermilion hover:text-white lg:w-auto"

@@ -3,7 +3,7 @@
 This log records important product, research, architecture and governance decisions. Add a dated entry when a decision changes project direction or creates a long-lived constraint.
 
 ## D-001 — Use East-West Commons as the working English brand
-- Status: Proposed
+- Status: Superseded on 2026-12-22; see D-014 for the current repository name.
 - Decision: Use 东西会客厅 as the Chinese public-facing brand and East-West Commons as the working English name; retain ai-civilization-dialogue as the repository name.
 - Rationale: The Chinese name carries the East/West and shared-conversation meanings; Commons communicates a shared, stewarded resource.
 - Revisit when: User research and native-speaker testing are available.
@@ -62,7 +62,7 @@ This log records important product, research, architecture and governance decisi
 - Revisit when: Comparisons become co-authored across two records, need their own review history, or a CMS replaces record-level edits. At that point promote them to first-class entities with explicit owner and comparandum references.
 
 ## D-010 — Publish a static GitHub Pages edition alongside the server app
-- Status: Accepted and deployed — 2026-12-15
+- Status: Accepted and deployed — 2026-12-15; original base path superseded by D-014.
 - Decision: Deploy a static export to GitHub Pages with `STATIC_EXPORT=1`. The build removes server-only route handlers and the locale proxy from the CI workspace, sets the `/ai-civilization-dialogue` base path, prerenders all reading routes and ships a branded `404.html`. The Thought Bridge detects the static build and runs the deterministic composition in the browser; the Dialogue Commons shows seed decisions read-only and states why.
 - Rationale: Pages is the only hosting available to the repository without a separate account or server credential. A static edition makes the reading experience, comparisons, search, citations and learning paths publicly accessible while keeping the source of truth single. Running the guide in the browser preserves the no-model, no-invented-citation guarantee without a server.
 - Trade-offs: The Pages edition cannot accept contributions or run the JSON API. It duplicates no content, but it does alter two behaviours at build time (`api`/`proxy` removal, `force-dynamic` removal) through a CI script, so the static build must be tested whenever server routes change. Base-path routing means the site is served under a repository subpath rather than a domain root.
@@ -88,3 +88,10 @@ This log records important product, research, architecture and governance decisi
 - Rationale: The previous front door began with civilizational concepts and provenance, which served researchers and educators better than ordinary readers. The project's stated goal is to serve ordinary people. A question-first structure lowers the cost of entry without lowering the evidentiary standard: the reading is plain, but every quotation still resolves to an existing source and every section carries an explicit limit. The layer also turns existing content into a reason to visit, instead of justifying more content production.
 - Trade-offs: Editorial labour moves from record collection to plain-language rewriting, which is slower to scale. Short readings risk false simplification; the required "it does not mean" line, one-distinction constraint and source panel are counterweights, not guarantees. The layer is untested with ordinary readers, remains L1, and is not therapy, legal or safety advice. It may still read as more literary than a mass audience wants; the reader test must decide.
 - Revisit when: 20–30 ordinary readers have tested the three readings. Keep and expand only if readers can retell a distinction and find it useful without feeling preached at. If not, rewrite the format before adding a fourth reading, and do not use page count or traffic as a substitute for comprehension.
+
+## D-014 — Derive GitHub Pages paths from the current repository
+- Status: Accepted — 2026-12-22
+- Decision: Build Pages with `NEXT_PUBLIC_BASE_PATH` and `NEXT_PUBLIC_SITE_URL` derived from the current repository name and owner in the GitHub Actions context. Require the base-path setting for static exports, keep the root locale redirect relative, and update current public links to `Greatbeing/civora`. This supersedes D-001's repository-name assumption and the initial path recorded in D-010.
+- Rationale: Renaming the project repository changed its Pages path, but the previous workflow and Next.js config continued emitting `/ai-civilization-dialogue` URLs. The new root redirected into the retired path, and all app navigation and assets pointed there, producing Pages 404s.
+- Verification: The Pages workflow checks the generated root redirect, localized routes, asset prefix, canonical URL and absence of the retired path before upload.
+- Revisit when: Pages moves to a custom domain or a user/organization site root, where the base-path convention differs.

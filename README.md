@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Greatbeing/ai-civilization-dialogue/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Greatbeing/ai-civilization-dialogue/ci.yml?branch=main&label=verify&style=flat-square&labelColor=191712&color=4A6757" alt="CI"></a>
-  <a href="https://github.com/Greatbeing/ai-civilization-dialogue/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/Greatbeing/ai-civilization-dialogue/pages.yml?branch=main&label=pages&style=flat-square&labelColor=191712&color=A3342B" alt="Pages"></a>
+  <a href="https://github.com/Greatbeing/civora/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Greatbeing/civora/ci.yml?branch=main&label=verify&style=flat-square&labelColor=191712&color=4A6757" alt="CI"></a>
+  <a href="https://github.com/Greatbeing/civora/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/Greatbeing/civora/pages.yml?branch=main&label=pages&style=flat-square&labelColor=191712&color=A3342B" alt="Pages"></a>
   <img src="https://img.shields.io/badge/stage-research%20preview%20%C2%B7%20L1-A3342B?style=flat-square&labelColor=191712" alt="Stage: research preview, L1">
   <a href="LICENSES.md"><img src="https://img.shields.io/badge/licence-Apache--2.0%20%2B%20CC%20BY%204.0-4A6757?style=flat-square&labelColor=191712" alt="Licence"></a>
 </p>
@@ -86,11 +86,11 @@ A working bilingual vertical slice of that MVP — not a mockup, not a productio
 
 | Reading | Lenses | The distinction it leaves |
 | --- | --- | --- |
-| [Why do I never feel like enough?](https://greatbeing.github.io/ai-civilization-dialogue/en/questions/not-enough) | 君子·无为·空 | **改善 / 证明 / 执取** — improve, prove, grasp |
-| [When someone hurts me, should I hit back?](https://greatbeing.github.io/ai-civilization-dialogue/en/questions/when-someone-hurts-me) | 恕·无为·慈悲 | **反击 / 设界 / 报复** — retaliate, set a boundary, take revenge |
-| [What would it mean to live well?](https://greatbeing.github.io/ai-civilization-dialogue/en/questions/a-good-life) | 仁·道·自然 | **方向 / 模板 / 表演** — direction, template, performance |
+| [Why do I never feel like enough?](https://greatbeing.github.io/civora/en/questions/not-enough) | 君子·无为·空 | **改善 / 证明 / 执取** — improve, prove, grasp |
+| [When someone hurts me, should I hit back?](https://greatbeing.github.io/civora/en/questions/when-someone-hurts-me) | 恕·无为·慈悲 | **反击 / 设界 / 报复** — retaliate, set a boundary, take revenge |
+| [What would it mean to live well?](https://greatbeing.github.io/civora/en/questions/a-good-life) | 仁·道·自然 | **方向 / 模板 / 表演** — direction, template, performance |
 
-If you cannot restate the distinction in your own words afterwards, the reading has failed — [tell us](https://github.com/Greatbeing/ai-civilization-dialogue/issues/new). The format, the six evidence rules and the reader test are in [HUMAN_QUESTIONS.md](docs/HUMAN_QUESTIONS.md).
+If you cannot restate the distinction in your own words afterwards, the reading has failed — [tell us](https://github.com/Greatbeing/civora/issues/new). The format, the six evidence rules and the reader test are in [HUMAN_QUESTIONS.md](docs/HUMAN_QUESTIONS.md).
 
 **01 · Atlas (文明图鉴).** Twelve sourced concept records — definition, original passages, bilingual translation notes, competing interpretations, comparisons with mandatory *limits of analogy*, a source ledger with rights status, editorial limits and previous/next paging.
 
@@ -108,7 +108,7 @@ Explore it at `/zh` or `/en`. The reader's route is short on purpose — **quest
 
 ## Static GitHub Pages edition
 
-A **static GitHub Pages edition is live** at [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/). Reading, the atlas, the Comparison Room, search, citations and learning paths are fully static. The Thought Bridge runs the same deterministic guide **in the browser** (still no external model); the Dialogue Commons shows seed decisions read-only, because Pages has no server storage. The server edition runs locally with `npm run dev`; review writes there stay closed until an operator sets `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`. See [deployment boundaries](docs/DEPLOYMENT.md) and [security boundaries](docs/SECURITY_BOUNDARIES.md).
+A **static GitHub Pages edition is live** at [greatbeing.github.io/civora](https://greatbeing.github.io/civora/). Reading, the atlas, the Comparison Room, search, citations and learning paths are fully static. The Thought Bridge runs the same deterministic guide **in the browser** (still no external model); the Dialogue Commons shows seed decisions read-only, because Pages has no server storage. The server edition runs locally with `npm run dev`; review writes there stay closed until an operator sets `EWC_REVIEW_TOKEN` and `EWC_REVIEWER_ID`. See [deployment boundaries](docs/DEPLOYMENT.md) and [security boundaries](docs/SECURITY_BOUNDARIES.md).
 
 The Pages build is produced by `.github/workflows/pages.yml` with `STATIC_EXPORT=1` and deploys **only from `main`**. `.github/workflows/ci.yml` runs typecheck, tests, the content audit and a production build on every pull request and non-main branch push. The static build is the same source and content as the server app; only `src/app/api` and `src/proxy.ts` are removed for the export, and the guide selects its in-browser path at build time.
 
@@ -272,27 +272,27 @@ We would rather be small and checkable than large and unverifiable. Trust, usefu
 
 | 读本 | 三双眼睛 | 留下的区分 |
 | --- | --- | --- |
-| [我为什么总觉得自己不够？](https://greatbeing.github.io/ai-civilization-dialogue/zh/questions/not-enough) | 君子·无为·空 | **改善 / 证明 / 执取** |
-| [别人冒犯我，我该不该反击？](https://greatbeing.github.io/ai-civilization-dialogue/zh/questions/when-someone-hurts-me) | 恕·无为·慈悲 | **反击 / 设界 / 报复** |
-| [怎样才算好好生活？](https://greatbeing.github.io/ai-civilization-dialogue/zh/questions/a-good-life) | 仁·道·自然 | **方向 / 模板 / 表演** |
+| [我为什么总觉得自己不够？](https://greatbeing.github.io/civora/zh/questions/not-enough) | 君子·无为·空 | **改善 / 证明 / 执取** |
+| [别人冒犯我，我该不该反击？](https://greatbeing.github.io/civora/zh/questions/when-someone-hurts-me) | 恕·无为·慈悲 | **反击 / 设界 / 报复** |
+| [怎样才算好好生活？](https://greatbeing.github.io/civora/zh/questions/a-good-life) | 仁·道·自然 | **方向 / 模板 / 表演** |
 
-读完之后，你应该能用自己的话把那个区分说出来，并且知道它从哪里来。如果说不出，是读本失败了——[请告诉我们](https://github.com/Greatbeing/ai-civilization-dialogue/issues/new)。格式、六条证据规则与读者测试的设计在 [HUMAN_QUESTIONS.md](docs/HUMAN_QUESTIONS.md)。
+读完之后，你应该能用自己的话把那个区分说出来，并且知道它从哪里来。如果说不出，是读本失败了——[请告诉我们](https://github.com/Greatbeing/civora/issues/new)。格式、六条证据规则与读者测试的设计在 [HUMAN_QUESTIONS.md](docs/HUMAN_QUESTIONS.md)。
 
 ### 现在能用的东西
 
 | 编号 | 模块 | 现在能做到什么 |
 | --- | --- | --- |
-| 00 | [人间问题](https://greatbeing.github.io/ai-civilization-dialogue/zh/questions) | 三篇中英双语读本，每一节都可回溯到图鉴记录与原文 |
-| 01 | [文明图鉴](https://greatbeing.github.io/ai-civilization-dialogue/zh/atlas) | 十二条有出处的概念记录：定义、原文、翻译说明、数种解读、带限度的对照、权利状态 |
-| 02 | [对照](https://greatbeing.github.io/ai-civilization-dialogue/zh/compare) | 十四组对照读本，附强制的「类比限度」；其中十三组直说对方尚无图鉴记录 |
-| 03 | [思想桥](https://greatbeing.github.io/ai-civilization-dialogue/zh/bridge) | 只从语料作答的向导：封闭引用、检索轨迹，证据不足时选择不作答 |
-| 04 | [学习路径](https://greatbeing.github.io/ai-civilization-dialogue/zh/paths) | 三条路线：开场判断题、四个阅读站点、收束问题，进度只在本机 |
-| 05 | [对话公地](https://greatbeing.github.io/ai-civilization-dialogue/zh/dialogue) | 投稿与审校台；审校写入默认关闭，不是生产级审核 |
+| 00 | [人间问题](https://greatbeing.github.io/civora/zh/questions) | 三篇中英双语读本，每一节都可回溯到图鉴记录与原文 |
+| 01 | [文明图鉴](https://greatbeing.github.io/civora/zh/atlas) | 十二条有出处的概念记录：定义、原文、翻译说明、数种解读、带限度的对照、权利状态 |
+| 02 | [对照](https://greatbeing.github.io/civora/zh/compare) | 十四组对照读本，附强制的「类比限度」；其中十三组直说对方尚无图鉴记录 |
+| 03 | [思想桥](https://greatbeing.github.io/civora/zh/bridge) | 只从语料作答的向导：封闭引用、检索轨迹，证据不足时选择不作答 |
+| 04 | [学习路径](https://greatbeing.github.io/civora/zh/paths) | 三条路线：开场判断题、四个阅读站点、收束问题，进度只在本机 |
+| 05 | [对话公地](https://greatbeing.github.io/civora/zh/dialogue) | 投稿与审校台；审校写入默认关闭，不是生产级审核 |
 | 06 | 开发者 | 有文档的 JSON API、双语站点地图、静态导出、59 个测试、结构错误会失败的内容审计 |
 
 ### 静态版与服务器版
 
-线上静态版在 [greatbeing.github.io/ai-civilization-dialogue](https://greatbeing.github.io/ai-civilization-dialogue/)，由 `.github/workflows/pages.yml` 生成，**只有 `main` 会部署**。阅读、图鉴、对照、搜索、引用、学习路径全部静态；思想桥在浏览器里跑同一套确定性逻辑（仍然没有外部模型）；对话公地只读，因为 Pages 没有服务端存储。
+线上静态版在 [greatbeing.github.io/civora](https://greatbeing.github.io/civora/)，由 `.github/workflows/pages.yml` 生成，**只有 `main` 会部署**。部署路径从当前仓库名自动生成，避免仓库改名后资源和路由继续指向旧路径。阅读、图鉴、对照、搜索、引用、学习路径全部静态；思想桥在浏览器里跑同一套确定性逻辑（仍然没有外部模型）；对话公地只读，因为 Pages 没有服务端存储。
 
 服务端版在本机用 `npm run dev` 运行；审校写入在配置操作员凭据前保持关闭。静态构建与服务端是同一份源码，导出时只移除 `src/app/api` 与 `src/proxy.ts`。
 

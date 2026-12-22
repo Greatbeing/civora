@@ -3,7 +3,7 @@
 ## Brand role
 - Chinese name: 东西会客厅
 - English working name: East-West Commons
-- Repository: ai-civilization-dialogue
+- Repository: civora
 - Category: AI-enabled, multilingual, cross-civilizational knowledge and dialogue platform.
 - Chinese tagline: 让世界彼此理解。
 - English tagline: A place for the world to understand one another.

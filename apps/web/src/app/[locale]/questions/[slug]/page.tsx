@@ -80,7 +80,7 @@ export default async function HumanQuestionPage({
   const { previous, next } = adjacentQuestions(question);
   const baseUrl =
     process.env.NEXT_PUBLIC_SITE_URL ??
-    "https://greatbeing.github.io/ai-civilization-dialogue";
+    "https://greatbeing.github.io/civora";
   const articleUrl = `${baseUrl}/${locale}/questions/${question.slug}`;
 
   const jsonLd = {
@@ -417,7 +417,7 @@ export default async function HumanQuestionPage({
                   <p className="mt-4 text-[11.5px] leading-[1.8] text-ink-3">
                     {isZh ? "发现引文、翻译或判断上的问题？" : "Found a problem with a quotation, translation or judgement?"}{" "}
                     <a
-                      href="https://github.com/Greatbeing/ai-civilization-dialogue/issues/new?template=content_review.yml"
+                      href="https://github.com/Greatbeing/civora/issues/new?template=content_review.yml"
                       target="_blank"
                       rel="noreferrer"
                       className="underline decoration-line-strong underline-offset-4 transition hover:text-vermilion"

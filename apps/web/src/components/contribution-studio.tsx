@@ -519,7 +519,7 @@ export function ContributionStudio({
                   : "Checkable corrections, translation notes, defensible alternative readings, or a precise question. Do not submit long copyrighted translations, personal data, or others' views without consent."}
               </p>
               <a
-                href="https://github.com/Greatbeing/ai-civilization-dialogue/blob/main/CONTRIBUTING.md"
+                href="https://github.com/Greatbeing/civora/blob/main/CONTRIBUTING.md"
                 target="_blank"
                 rel="noreferrer"
                 className="mt-3 inline-flex items-center gap-1 font-mono text-[8.5px] uppercase tracking-[0.06em] text-ink-2 underline-offset-4 hover:text-vermilion hover:underline"

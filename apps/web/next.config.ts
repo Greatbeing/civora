@@ -5,12 +5,16 @@ import { fileURLToPath } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(here, "../..");
 const staticExport = process.env.STATIC_EXPORT === "1";
-const pagesBasePath = "/ai-civilization-dialogue";
+const pagesBasePath = process.env.NEXT_PUBLIC_BASE_PATH;
+
+if (staticExport && pagesBasePath === undefined) {
+  throw new Error("NEXT_PUBLIC_BASE_PATH must be set for a static Pages export.");
+}
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   output: staticExport ? "export" : undefined,
-  basePath: staticExport ? pagesBasePath : undefined,
+  basePath: staticExport ? pagesBasePath ?? "" : undefined,
   trailingSlash: staticExport,
   images: staticExport ? { unoptimized: true } : { formats: ["image/avif", "image/webp"] },
   agentRules: false,

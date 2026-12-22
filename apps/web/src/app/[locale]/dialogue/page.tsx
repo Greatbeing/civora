@@ -155,7 +155,7 @@ export default async function DialoguePage({
                   <ArrowUpRight size={13} strokeWidth={1.5} />
                 </Link>
                 <a
-                  href="https://github.com/Greatbeing/ai-civilization-dialogue/issues/new/choose"
+                  href="https://github.com/Greatbeing/civora/issues/new/choose"
                   target="_blank"
                   rel="noreferrer"
                   className="btn btn-primary"
