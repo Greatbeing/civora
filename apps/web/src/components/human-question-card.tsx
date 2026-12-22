@@ -42,16 +42,16 @@ export function HumanQuestionCard({
 
       <div className="relative z-10 flex items-center justify-between gap-4">
         <p
-          className={`font-mono text-[9px] uppercase tracking-[0.14em] ${
-            featured ? "text-paper/55" : "text-ink-3"
+          className={`font-mono text-[11px] uppercase tracking-[0.14em] ${
+            featured ? "text-paper/80" : "text-ink-3"
           }`}
         >
           {isZh ? "人间问题" : "A human question"} · Q
           {String(question.number).padStart(2, "0")}
         </p>
         <span
-          className={`inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.08em] ${
-            featured ? "text-paper/45" : "text-ink-3"
+          className={`inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.08em] ${
+            featured ? "text-paper/80" : "text-ink-3"
           }`}
         >
           <Clock3 size={11} strokeWidth={1.5} />
@@ -71,7 +71,7 @@ export function HumanQuestionCard({
         </h3>
         <p
           className={`mt-4 max-w-xl text-[13px] leading-[1.85] ${
-            featured ? "text-paper/65" : "text-ink-2"
+            featured ? "text-paper/80" : "text-ink-2"
           }`}
         >
           {isZh ? question.standfirst_zh : question.standfirst_en}
@@ -87,9 +87,9 @@ export function HumanQuestionCard({
           {concepts.map((concept) => (
             <span
               key={concept.id}
-              className={`border px-2 py-1 font-mono text-[8.5px] uppercase tracking-[0.06em] ${
+              className={`border px-2 py-1 font-mono text-[11px] uppercase tracking-[0.06em] ${
                 featured
-                  ? "border-paper/20 text-paper/55"
+                  ? "border-paper/20 text-paper/80"
                   : "border-line bg-paper text-ink-3"
               }`}
             >
@@ -98,9 +98,9 @@ export function HumanQuestionCard({
           ))}
         </div>
         <span
-          className={`inline-flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.1em] ${
+          className={`inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.1em] ${
             featured
-              ? "text-paper/70 transition group-hover:text-paper"
+              ? "text-paper/80 transition group-hover:text-paper"
               : "text-ink-3 transition group-hover:text-vermilion"
           }`}
         >

@@ -60,7 +60,7 @@ export function TraditionChip({
   const item = TRADITIONS[tradition];
   if (!item) return null;
   return (
-    <span className="inline-flex items-center gap-1.5 border border-line bg-surface px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.08em] text-ink-2">
+    <span className="inline-flex items-center gap-1.5 border border-line bg-surface px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-2">
       {showGlyph ? <span className="font-serif text-xs text-vermilion">{item.glyph}</span> : null}
       {item[locale]}
     </span>
@@ -85,7 +85,7 @@ export function StatusBadge({
         : "border-line bg-surface-2 text-ink-2";
   return (
     <span
-      className={`inline-flex items-center gap-1.5 border px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.08em] ${color}`}
+      className={`inline-flex items-center gap-1.5 border px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.08em] ${color}`}
     >
       <span className="inline-block h-1 w-1 rounded-full bg-current" />
       {label}
@@ -120,7 +120,7 @@ export function ReviewMeter({
           />
         ))}
       </span>
-      <span className="font-mono text-[10px] uppercase tracking-[0.08em] text-ink-3">
+      <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">
         {compact ? `L${level}` : `${label} · L${level}`}
       </span>
     </div>
@@ -139,7 +139,7 @@ export function RightsBadge({
     rights === "public_domain_verified" || rights === "open_license_verified";
   return (
     <span
-      className={`inline-flex border px-2 py-0.5 font-mono text-[9.5px] uppercase tracking-[0.06em] ${
+      className={`inline-flex border px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.06em] ${
         open
           ? "border-celadon/35 bg-celadon/[0.07] text-celadon"
           : "border-gold/35 bg-gold/[0.06] text-gold"
@@ -159,7 +159,7 @@ export function ClaimTypeChip({
 }) {
   const label = CLAIM_TYPES[type]?.[locale] ?? type;
   return (
-    <span className="inline-flex border border-line bg-paper px-2 py-0.5 font-mono text-[9.5px] uppercase tracking-[0.06em] text-ink-3">
+    <span className="inline-flex border border-line bg-paper px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
       {label}
     </span>
   );
@@ -176,7 +176,7 @@ export function ClaimStatusChip({
   const accent = status === "debated" || status === "needs_review";
   return (
     <span
-      className={`font-mono text-[9.5px] uppercase tracking-[0.06em] ${
+      className={`font-mono text-[11px] uppercase tracking-[0.06em] ${
         accent ? "text-vermilion" : "text-celadon"
       }`}
     >
@@ -194,7 +194,7 @@ export function ComparisonStatusChip({
 }) {
   const label = COMPARISON_STATUS[status]?.[locale] ?? status;
   return (
-    <span className="font-mono text-[9.5px] uppercase tracking-[0.06em] text-ink-3">
+    <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
       {label}
     </span>
   );

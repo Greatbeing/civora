@@ -154,8 +154,8 @@
 
   .eyebrow {
     font-family: var(--font-mono-stack);
-    font-size: 0.625rem;
-    letter-spacing: 0.18em;
+    font-size: 0.6875rem;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--ink-3);
   }
@@ -628,9 +628,9 @@ html:not([lang="en"]) .locale-en {
   gap: 0.8rem;
   min-height: 1.2rem;
   font-family: var(--font-mono-stack);
-  font-size: 0.55rem;
+  font-size: 0.6875rem;
   line-height: 1.4;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -860,9 +860,9 @@ html:not([lang="en"]) .locale-en {
   right: 0.7rem;
   writing-mode: vertical-rl;
   font-family: var(--font-mono-stack);
-  font-size: 0.48rem;
+  font-size: 0.6875rem;
   line-height: 1.5;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-2);
   opacity: 0;
@@ -874,7 +874,7 @@ html:not([lang="en"]) .locale-en {
   z-index: 3;
   left: 0.7rem;
   bottom: 0.7rem;
-  width: 184px;
+  width: 196px;
   padding: 0.6rem 0.7rem 0.55rem;
   border: 1px solid color-mix(in srgb, var(--line-strong) 70%, transparent);
   background: color-mix(in srgb, var(--paper) 92%, transparent);
@@ -886,9 +886,9 @@ html:not([lang="en"]) .locale-en {
 
 .entry-plate__index {
   font-family: var(--font-mono-stack);
-  font-size: 0.45rem;
+  font-size: 0.6875rem;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.1em;
   color: var(--vermilion);
 }
 
@@ -913,9 +913,9 @@ html:not([lang="en"]) .locale-en {
 
 .entry-plate__name span {
   font-family: var(--font-mono-stack);
-  font-size: 0.46rem;
+  font-size: 0.6875rem;
   line-height: 1.3;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -925,9 +925,9 @@ html:not([lang="en"]) .locale-en {
   padding-top: 0.3rem;
   border-top: 1px solid var(--line);
   font-family: var(--font-mono-stack);
-  font-size: 0.45rem;
+  font-size: 0.6875rem;
   line-height: 1.5;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -939,9 +939,9 @@ html:not([lang="en"]) .locale-en {
   align-items: center;
   gap: 0.7rem;
   font-family: var(--font-mono-stack);
-  font-size: 0.55rem;
+  font-size: 0.6875rem;
   line-height: 1;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-3);
   opacity: 0;
@@ -1099,9 +1099,9 @@ html:not([lang="en"]) .locale-en {
 .entry-stats dd {
   margin-top: 0.4rem;
   font-family: var(--font-mono-stack);
-  font-size: 0.45rem;
+  font-size: 0.6875rem;
   line-height: 1.45;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -1113,8 +1113,8 @@ html:not([lang="en"]) .locale-en {
 
   .entry-stats dd {
     margin-top: 0.45rem;
-    font-size: 0.46rem;
-    letter-spacing: 0.08em;
+    font-size: 0.6875rem;
+    letter-spacing: 0.05em;
   }
 }
 
@@ -1124,7 +1124,7 @@ html:not([lang="en"]) .locale-en {
   gap: 0.6rem;
   margin-top: 1.35rem;
   font-family: var(--font-mono-stack);
-  font-size: 0.48rem;
+  font-size: 0.6875rem;
   line-height: 1;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -1179,9 +1179,9 @@ html:not([lang="en"]) .locale-en {
 
 .entry-corpus__label {
   font-family: var(--font-mono-stack);
-  font-size: 0.46rem;
+  font-size: 0.6875rem;
   line-height: 1.4;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -1192,9 +1192,9 @@ html:not([lang="en"]) .locale-en {
   align-items: center;
   gap: 0.35rem 1.1rem;
   font-family: var(--font-mono-stack);
-  font-size: 0.48rem;
+  font-size: 0.6875rem;
   line-height: 1.4;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -1415,7 +1415,7 @@ html:not([lang="en"]) .locale-en {
   }
 
   .entry-plate {
-    width: 148px;
+    width: 164px;
     padding: 0.5rem 0.6rem 0.45rem;
   }
 
@@ -1428,12 +1428,12 @@ html:not([lang="en"]) .locale-en {
   }
 
   .entry-plate__meta {
-    font-size: 0.37rem;
+    font-size: 0.6875rem;
   }
 
   .entry-portal__head,
   .entry-portal__foot {
-    font-size: 0.45rem;
+    font-size: 0.6875rem;
   }
 }
 
@@ -1534,6 +1534,10 @@ html:not([lang="en"]) .locale-en {
   background: transparent;
   color: var(--ink);
   outline: none;
+}
+
+html[data-overture="done"] .overture {
+  display: none !important;
 }
 
 .overture::before {
@@ -1725,9 +1729,9 @@ html:not([lang="en"]) .locale-en {
 .overture__brand-text p:last-child {
   margin-top: 0.28rem;
   font-family: var(--font-mono-stack);
-  font-size: 0.43rem;
+  font-size: 0.6875rem;
   line-height: 1;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -1739,12 +1743,17 @@ html:not([lang="en"]) .locale-en {
 }
 
 .overture__skip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
   border-bottom: 1px solid transparent;
-  padding-block: 0.4rem;
+  padding: 0.5rem 0.75rem;
   font-family: var(--font-mono-stack);
-  font-size: 0.55rem;
+  font-size: 0.6875rem;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-3);
   transition:
@@ -1829,9 +1838,9 @@ html:not([lang="en"]) .locale-en {
   gap: 0.32rem;
   transform: translateX(-50%);
   font-family: var(--font-mono-stack);
-  font-size: 0.62rem;
+  font-size: 0.6875rem;
   line-height: 1;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-2);
   text-align: center;
@@ -1852,8 +1861,8 @@ html:not([lang="en"]) .locale-en {
 }
 
 .overture__cue-en {
-  font-size: 0.45rem;
-  letter-spacing: 0.14em;
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
   color: var(--ink-3);
 }
 
@@ -1933,11 +1942,11 @@ html:not([lang="en"]) .locale-en {
   }
 
   .overture__brand-text p:last-child {
-    font-size: 0.4rem;
+    font-size: 0.6875rem;
   }
 
   .overture__cue {
-    font-size: 0.56rem;
+    font-size: 0.6875rem;
   }
 
   .overture__foot {
@@ -1966,7 +1975,7 @@ html:not([lang="en"]) .locale-en {
   }
 
   .overture__cue {
-    font-size: 0.48rem;
+    font-size: 0.6875rem;
   }
 
   .overture__line {

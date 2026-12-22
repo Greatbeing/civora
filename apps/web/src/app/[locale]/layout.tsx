@@ -85,7 +85,7 @@ export default async function LocaleLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var t=localStorage.getItem('ewc-theme');if(t==='dark'){document.documentElement.classList.add('dark');}}catch(e){}`,
+            __html: `try{var t=localStorage.getItem('ewc-theme');if(t==='dark'){document.documentElement.classList.add('dark');}}catch(e){}try{if(sessionStorage.getItem('ewc-overture-entered')==='1'){document.documentElement.dataset.overture='done';}}catch(e){}`,
           }}
         />
         <noscript

@@ -47,7 +47,7 @@ export function ConceptCard({
           </h3>
           <span className="font-serif text-base text-ink-3">{secondary}</span>
         </div>
-        <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.12em] text-ink-3">
+        <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-3">
           {concept.labels.transliteration}
           {tradition ? ` · ${tradition[locale]}` : ""}
         </p>
@@ -59,7 +59,7 @@ export function ConceptCard({
 
       <div className="relative z-10 mt-auto flex items-end justify-between gap-3 border-t border-line pt-5">
         <ReviewMeter level={concept.editorial.review_level} locale={locale} compact />
-        <span className="flex items-center gap-2 font-mono text-[9.5px] uppercase tracking-[0.06em] text-ink-3">
+        <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">
           {concept.source_references.length} {UI[locale].sources}
           <ArrowUpRight
             size={12}

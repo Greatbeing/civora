@@ -27,10 +27,10 @@ export function LocaleSwitch({
         }
       }}
       aria-label={UI[locale].language}
-      className="flex h-9 items-center gap-1.5 px-2 font-mono text-[10px] uppercase tracking-[0.08em] text-ink-3 transition hover:text-ink"
+      className="flex h-9 items-center gap-1.5 px-2 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3 transition hover:text-ink"
     >
       <span className={locale === "zh" ? "text-ink" : "text-ink-3"}>中</span>
-      <span className="text-line-strong">/</span>
+      <span aria-hidden="true" className="text-line-strong">/</span>
       <span className={locale === "en" ? "text-ink" : "text-ink-3"}>EN</span>
     </Link>
   );

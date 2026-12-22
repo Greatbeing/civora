@@ -105,7 +105,7 @@ export function JourneyStepper({ locale }: { locale: Locale }) {
                 }`}
               >
                 <span
-                  className={`font-mono text-[10px] tracking-[0.08em] transition ${
+                  className={`font-mono text-[11px] tracking-[0.08em] transition ${
                     selected ? "text-vermilion" : "text-ink-3"
                   }`}
                 >
@@ -162,7 +162,7 @@ export function JourneyStepper({ locale }: { locale: Locale }) {
           {step.href ? (
             <Link
               href={localePath(locale, step.href)}
-              className="mt-5 inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-vermilion underline-offset-4 hover:underline"
+              className="mt-5 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-vermilion underline-offset-4 hover:underline"
             >
               {isZh ? step.zhCta : step.enCta}
               <ArrowUpRight size={10} strokeWidth={1.7} />

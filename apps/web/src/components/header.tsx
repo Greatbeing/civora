@@ -92,7 +92,7 @@ export function Header({
               <span className="font-serif text-[17px] tracking-[0.04em] text-ink">
                 {BRAND.zh}
               </span>
-              <span className="mt-1.5 font-mono text-[8.5px] uppercase tracking-[0.2em] text-ink-3">
+              <span className="mt-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-3">
                 {BRAND.en}
               </span>
             </span>
@@ -130,7 +130,7 @@ export function Header({
             >
               <Search size={13} strokeWidth={1.5} />
               <span className="font-sans text-[11px]">{ui.search}</span>
-              <span className="font-mono text-[9px] text-ink-3">⌘K</span>
+              <span className="font-mono text-[11px] text-ink-3">⌘K</span>
             </button>
             <button
               type="button"
@@ -185,7 +185,7 @@ export function Header({
                 className="group flex items-baseline justify-between border-b border-line py-4"
               >
                 <span className="flex items-baseline gap-4">
-                  <span className="font-mono text-[10px] text-vermilion">{item.num}</span>
+                  <span className="font-mono text-[11px] text-vermilion">{item.num}</span>
                   <span className="font-serif text-[2rem] leading-none text-ink">
                     {item[locale]}
                   </span>
@@ -200,7 +200,7 @@ export function Header({
           </nav>
 
           <div className="wrap flex items-center justify-between border-t border-line py-4">
-            <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-ink-3">
+            <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-3">
               {BRAND.en}
             </p>
             <div className="flex items-center gap-2">

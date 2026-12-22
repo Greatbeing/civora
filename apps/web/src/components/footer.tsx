@@ -70,7 +70,7 @@ export function Footer({ locale }: { locale: Locale }) {
               <BrandMark size={36} />
               <div>
                 <p className="font-serif text-lg tracking-[0.04em]">{BRAND.zh}</p>
-                <p className="mt-1 font-mono text-[8.5px] uppercase tracking-[0.2em] text-ink-3">
+                <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-2">
                   {BRAND.en}
                 </p>
               </div>
@@ -78,7 +78,7 @@ export function Footer({ locale }: { locale: Locale }) {
             <p className="mt-6 max-w-sm font-serif text-[1.35rem] leading-[1.5] text-ink text-pretty">
               {isZh ? BRAND.zhTagline : BRAND.enTagline}
             </p>
-            <p className="mt-3 max-w-sm text-[13px] leading-relaxed text-ink-3">
+            <p className="mt-3 max-w-sm text-[13px] leading-relaxed text-ink-2">
               {isZh ? BRAND.missionZh : BRAND.missionEn}
             </p>
             <div className="mt-6 flex w-fit overflow-hidden border border-line">
@@ -86,12 +86,12 @@ export function Footer({ locale }: { locale: Locale }) {
                 href={`${REPO}`}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-2 bg-surface px-3 py-2 font-mono text-[9.5px] uppercase tracking-[0.08em] text-ink-2 transition hover:text-vermilion"
+                className="flex items-center gap-2 bg-surface px-3 py-2 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-2 transition hover:text-vermilion"
               >
                 GitHub · Apache-2.0
                 <ArrowUpRight size={11} strokeWidth={1.5} />
               </a>
-              <span className="bg-vermilion px-3 py-2 font-mono text-[9.5px] uppercase tracking-[0.08em] text-[#f8f2e6]">
+              <span className="bg-[#a3342b] px-3 py-2 font-mono text-[11px] uppercase tracking-[0.08em] text-[#f8f2e6]">
                 CC BY 4.0
               </span>
             </div>
@@ -99,7 +99,7 @@ export function Footer({ locale }: { locale: Locale }) {
 
           {columns.map((column) => (
             <nav key={column.title} aria-label={column.title}>
-              <p className="eyebrow mb-4">{column.title}</p>
+              <p className="eyebrow mb-4 text-ink-2">{column.title}</p>
               <ul className="space-y-2.5">
                 {column.links.map((link) => (
                   <li key={link.label}>
@@ -132,7 +132,7 @@ export function Footer({ locale }: { locale: Locale }) {
         </div>
 
         <div className="mt-14 flex flex-col gap-3 border-t border-line pt-6 md:flex-row md:items-center md:justify-between">
-          <p className="font-mono text-[9.5px] uppercase tracking-[0.1em] text-ink-3">
+          <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-2">
             © 2026 East-West Commons ·{" "}
             {STATIC_EXPORT
               ? isZh
@@ -142,7 +142,7 @@ export function Footer({ locale }: { locale: Locale }) {
                 ? "研究预览 · 尚未公开发布"
                 : "Research preview · not publicly launched"}
           </p>
-          <p className="font-mono text-[9.5px] uppercase tracking-[0.1em] text-ink-3">
+          <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-2">
             {isZh
               ? "以开放方式构建 · 以严谨方式呈现"
               : "Built in the open · presented with care"}

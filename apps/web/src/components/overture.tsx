@@ -12,6 +12,16 @@ const MARK_PATH = "M84 12 H12 V84 H84 V28 H28 V68 H68 V48 H48";
 /** One module-level flag per page load: entering is a threshold, not a loop. */
 let enteredThisLoad = false;
 
+const STORAGE_KEY = "ewc-overture-entered";
+
+function hasEnteredSession() {
+  try {
+    return window.sessionStorage.getItem(STORAGE_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
 function Plan() {
   return (
     <svg
@@ -92,10 +102,22 @@ export function Overture({ locale }: { locale: Locale }) {
     }
     setOpening(false);
     document.documentElement.dataset.overture = "done";
+    try {
+      window.sessionStorage.setItem(STORAGE_KEY, "1");
+    } catch {
+      /* storage unavailable */
+    }
     setActive(false);
   }, []);
 
   useEffect(() => {
+    if (hasEnteredSession()) {
+      enteredThisLoad = true;
+      document.documentElement.dataset.overture = "done";
+      if (active) setActive(false);
+      return;
+    }
+
     if (!active) {
       document.documentElement.dataset.overture = "done";
       return;
